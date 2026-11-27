@@ -486,9 +486,9 @@ body{font-size:14.5px}
 (() => {
 /* ================= CẤU HÌNH (shop sửa ở đây) ================= */
 const SHOP  = { ten: 'Quynh Trang Authentic', zalo: 'https://zalo.me/0915506709', messenger: 'https://m.me/authenticquynhtrang', demo: false };
-const SALE  = { ten: 'Sale cuối năm', han: '2026-11-25T23:59:00+07:00', phi: 8, coc: 50, lamTron: 1000 };
+const SALE  = { ten: 'Black Friday', han: '2026-11-28T05:59:00+07:00', phi: 8, coc: 50, lamTron: 1000 };
 const RATE_DU_PHONG = { USD: 26300, KRW: 19, JPY: 172, CNY: 3650, EUR: 30500, GBP: 35000 };   /* đ cho 1 đơn vị ngoại tệ, dùng khi không lấy được tỷ giá */
-const SHEET_CSV = '';   /* link Google Sheet đã "Xuất bản lên web" dạng CSV. Để trống = dùng dữ liệu mẫu bên dưới */
+const SHEET_CSV = 'products.csv';   /* link Google Sheet đã "Xuất bản lên web" dạng CSV. Để trống = dùng dữ liệu mẫu bên dưới */
 /* Dữ liệu mẫu, cột giống hệt Google Sheet. hinh/mauve chỉ dùng để vẽ hình minh hoạ khi chưa có ảnh thật */
 const MAU = [
  {ma:'M02',link:'https://www.massimodutti.com/es/100-wool-striped-knit-polo-l05616595?pelement=62769715&colorId=809&style=0',ten:'Polo len 100% kẻ sọc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'S,M,L,XL',het_size:'',mau:'Xám',anh:'https://static.massimodutti.net/assets/public/d722/2eed/3c3543108676/1d8e305f4d9b/05616595809-o1/05616595809-o1.jpg?ts=1786442635900&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#8c9096'},
@@ -593,7 +593,7 @@ const sel = {};
 const picks = ma => sel[ma] || (sel[ma] = {size: '', mau: ''});
 
 /* hiển thị */
-let cat = 'all', kw = '', sortBy = 'def';
+let cat = 'all', kw = '', sortBy = 'def', LIMIT = 60;
 const cats = () => ['all', ...new Set(DATA.map(p => p.loai).filter(Boolean))];
 function card(p) {
   const s = sizesOf(p), m = mauOf(p), het = soldOut(p), d = off(p), pk = picks(p.ma), em = pk.mau || m[0] || '';
@@ -611,7 +611,7 @@ function render() {
   if (sortBy === 'asc') ps.sort((a, b) => price(a) - price(b));
   if (sortBy === 'desc') ps.sort((a, b) => price(b) - price(a));
   if (sortBy === 'off') ps.sort((a, b) => off(b) - off(a));
-  $('#grid').innerHTML = ps.map(card).join('') || '<p class="empty" style="grid-column:1/-1">Không tìm thấy sản phẩm phù hợp.</p>';
+  $('#grid').innerHTML = (ps.slice(0, LIMIT).map(card).join('') || '<p class="empty" style="grid-column:1/-1">Không tìm thấy sản phẩm phù hợp.</p>') + (ps.length > LIMIT ? `<div style="grid-column:1/-1;text-align:center;padding:12px 0"><button class="btn btn-sale" type="button" data-more>Xem thêm (còn ${ps.length - LIMIT} sản phẩm)</button></div>` : '');
   $('#count').textContent = `${ps.length} sản phẩm`;
   $('#dealGrid').innerHTML = [...DATA].filter(p => !soldOut(p) && off(p)).sort((a, b) => off(b) - off(a)).slice(0, 4).map(card).join('');
 }
@@ -665,13 +665,14 @@ document.addEventListener('click', e => {
   const i = e.target.closest('[data-inc]'); if (i) { order.get(i.dataset.inc).q++; save(); paintOrder(); return; }
   const dl = e.target.closest('[data-del]'); if (dl) { order.delete(dl.dataset.del); save(); paintOrder(); return; }
   const d = e.target.closest('[data-dec]'); if (d) { const o = order.get(d.dataset.dec); o.q--; if (o.q <= 0) order.delete(d.dataset.dec); save(); paintOrder(); return; }
-  const f = e.target.closest('[data-cat]'); if (f) { cat = (cat === f.dataset.cat && cat !== 'all') ? 'all' : f.dataset.cat; paintCats(); render(); $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); return; }
+  if (e.target.closest('[data-more]')) { LIMIT += 60; render(); return; }
+  const f = e.target.closest('[data-cat]'); if (f) { LIMIT = 60; cat = (cat === f.dataset.cat && cat !== 'all') ? 'all' : f.dataset.cat; paintCats(); render(); $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); return; }
   if (e.target.closest('[data-open]')) { if (!cnt()) { $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); say('Chọn sản phẩm trước nhé'); return; } open($('#orderDlg')); }
 });
 $$('.dlg').forEach(dl => dl.addEventListener('click', e => { if (e.target === dl || e.target.closest('[data-close]')) close(dl); }));
 addEventListener('keydown', e => { if (e.key === 'Escape') $$('.dlg').forEach(dl => dl.hidden || close(dl)); });
-$('#q').addEventListener('input', e => { kw = e.target.value.trim().toLowerCase(); render(); });
-$('#sort').addEventListener('change', e => { sortBy = e.target.value; render(); });
+$('#q').addEventListener('input', e => { LIMIT = 60; kw = e.target.value.trim().toLowerCase(); render(); });
+$('#sort').addEventListener('change', e => { LIMIT = 60; sortBy = e.target.value; render(); });
 $('#mode').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; mode = b.dataset.v; $$('#mode button').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#whLbl').textContent = mode === 'Nhận tại shop' ? 'Ngày giờ ghé nhận' : 'Địa chỉ nhận hàng'; });
 
 /* gửi đơn */
