@@ -110,6 +110,7 @@ select{border:0;border-radius:14px;background:var(--paper);box-shadow:var(--shad
 .chips::-webkit-scrollbar{display:none}
 .fb{flex:none;border:0;border-radius:999px;padding:9px 16px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--line);font-weight:700;font-size:14px;min-height:40px}
 .fb[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+.brands{margin-bottom:8px}.brands .fb{font-weight:800;letter-spacing:.02em}.brands .fb small{font-weight:600;opacity:.7;margin-left:6px}.brands .fb[aria-pressed=true]{background:var(--pri);color:#fff}
 .count{color:var(--muted);font-size:13.5px;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
 .card{background:var(--paper);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;padding:10px}
@@ -359,6 +360,8 @@ body{font-size:14.5px}
     <a href="#catIcons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>Danh mục</a>
     <a href="#deals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 12l9-9h8v8l-9 9z"/><circle cx="15.5" cy="8.5" r="1.3"/></svg>Giá sốc <span class="hot">Hot</span></a>
     <a href="#san-pham"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6 .7-4.4 4.1 1.2 6L12 16.5 6.6 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Tất cả sản phẩm</a>
+    <a href="#san-pham" data-brand="Massimo Dutti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Massimo Dutti</a>
+    <a href="#san-pham" data-brand="COS"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>COS</a>
     <hr>
     <button type="button" data-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Đơn của tôi <span class="hot" id="sideCnt">0</span></button>
     <a href="#huong-dan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.1"/></svg>Lưu ý đặt hàng</a>
@@ -402,6 +405,7 @@ body{font-size:14.5px}
 
   <section id="san-pham" class="sec">
     <div class="sec-h"><h2>Gợi ý cho bạn</h2><select id="sort" aria-label="Sắp xếp"><option value="def">Nổi bật</option><option value="asc">Giá tăng dần</option><option value="desc">Giá giảm dần</option><option value="off">Giảm sâu nhất</option></select></div>
+    <div class="chips brands" id="brands" role="group" aria-label="Lọc theo hãng"></div>
     <div class="chips" id="cats" role="group" aria-label="Lọc theo loại"></div>
     <p class="count" id="count"></p>
     <div class="grid" id="grid"></div>
@@ -486,9 +490,10 @@ body{font-size:14.5px}
 (() => {
 /* ================= CẤU HÌNH (shop sửa ở đây) ================= */
 const SHOP  = { ten: 'Quynh Trang Authentic', zalo: 'https://zalo.me/0915506709', messenger: 'https://m.me/authenticquynhtrang', demo: false };
-const SALE  = { ten: 'Black Friday', han: '2026-11-28T05:59:00+07:00', phi: 8, coc: 50, lamTron: 1000 };
+const SALE  = { ten: 'Sale COS Nhật & Massimo Dutti', han: '2026-12-25T23:59:00+07:00', phi: 8, coc: 50, lamTron: 1000 };
 const RATE_DU_PHONG = { USD: 26300, KRW: 19, JPY: 172, CNY: 3650, EUR: 30500, GBP: 35000 };   /* đ cho 1 đơn vị ngoại tệ, dùng khi không lấy được tỷ giá */
-const SHEET_CSV = 'products.csv';   /* link Google Sheet đã "Xuất bản lên web" dạng CSV. Để trống = dùng dữ liệu mẫu bên dưới */
+const SHEET_CSV = 'products.csv';
+const HAN_HANG = { 'COS': '2026-11-30T21:59:00+07:00' };   /* hạn riêng từng hãng: quá hạn thì sản phẩm hãng đó tự ẩn khỏi web */   /* link Google Sheet đã "Xuất bản lên web" dạng CSV. Để trống = dùng dữ liệu mẫu bên dưới */
 /* Dữ liệu mẫu, cột giống hệt Google Sheet. hinh/mauve chỉ dùng để vẽ hình minh hoạ khi chưa có ảnh thật */
 const MAU = [
  {ma:'M02',link:'https://www.massimodutti.com/es/100-wool-striped-knit-polo-l05616595?pelement=62769715&colorId=809&style=0',ten:'Polo len 100% kẻ sọc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'S,M,L,XL',het_size:'',mau:'Xám',anh:'https://static.massimodutti.net/assets/public/d722/2eed/3c3543108676/1d8e305f4d9b/05616595809-o1/05616595809-o1.jpg?ts=1786442635900&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#8c9096'},
@@ -580,8 +585,9 @@ function parseCSV(t) {
   return rows.filter(r => r.some(x => x.trim())).map(r => Object.fromEntries(h.map((k, i) => [k, (r[i] || '').trim()])));
 }
 async function loadData() {
-  if (SHEET_CSV) { try { const r = await fetch(SHEET_CSV, {cache: 'no-store'}); DATA = parseCSV(await r.text()); if (DATA.length) return; } catch {} }
-  DATA = MAU;
+  const conHan = p => !(HAN_HANG[p.hang] && Date.now() > new Date(HAN_HANG[p.hang]).getTime());
+  if (SHEET_CSV) { try { const r = await fetch(SHEET_CSV, {cache: 'no-store'}); DATA = parseCSV(await r.text()).filter(conHan); if (DATA.length) return; } catch {} }
+  DATA = MAU.filter(conHan);
 }
 const sizesOf = p => list(p.size), hetOf = p => list(p.het_size), mauOf = p => list(p.mau);
 const szOut = (p, z, m) => hetOf(p).includes(z) || (m && hetOf(p).includes(z + '@' + m));   /* het_size: "XL" = hết mọi màu, "XL@Đen" = chỉ hết màu Đen */
@@ -593,12 +599,12 @@ const sel = {};
 const picks = ma => sel[ma] || (sel[ma] = {size: '', mau: ''});
 
 /* hiển thị */
-let cat = 'all', kw = '', sortBy = 'def', LIMIT = 60;
-const cats = () => ['all', ...new Set(DATA.map(p => p.loai).filter(Boolean))];
+let cat = 'all', brand = 'all', kw = '', sortBy = 'def', LIMIT = 60;
+const cats = () => ['all', ...new Set(DATA.filter(p => brand === 'all' || p.hang === brand).map(p => p.loai).filter(Boolean))];
 function card(p) {
   const s = sizesOf(p), m = mauOf(p), het = soldOut(p), d = off(p), pk = picks(p.ma), em = pk.mau || m[0] || '';
   return `<article class="card${het ? ' soldout' : ''}" data-ma="${esc(p.ma)}">
-    <div class="ph">${pic(p)}${d ? `<span class="badge">-${d}%</span>` : ''}<span class="src">${esc(p.hang || '')}</span></div>
+    <div class="ph">${pic(p)}${d ? `<span class="badge">-${d}%</span>` : ''}<span class="src" data-brand="${esc(p.hang || '')}" style="cursor:pointer">${esc(p.hang || '')}</span></div>
     <div class="cb"><span class="brand">${esc(p.hang || p.nguon || '')}</span><h3>${esc(p.ten)}</h3>
     <div class="price"><b>${fmt(price(p))}</b><span class="kg">+kg</span>${oldPrice(p) ? `<s>${fmt(oldPrice(p))}</s>` : ''}</div>
     <span class="orig">Giá gốc ${gocTxt(p)}${p.link ? ` · <a class="lk" href="${esc(p.link)}" target="_blank" rel="noopener">Xem trên web hãng ↗</a>` : ''}</span>
@@ -607,16 +613,18 @@ function card(p) {
     <button class="btn btn-sale add" type="button" data-add="${esc(p.ma)}" ${het ? 'disabled' : ''}>${het ? 'Hết hàng' : '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Thêm vào đơn'}</button></div></article>`;
 }
 function render() {
-  let ps = DATA.filter(p => (cat === 'all' || p.loai === cat) && (!kw || (p.ten + ' ' + p.hang + ' ' + p.loai).toLowerCase().includes(kw)));
+  let ps = DATA.filter(p => (brand === 'all' || p.hang === brand) && (cat === 'all' || p.loai === cat) && (!kw || (p.ten + ' ' + p.hang + ' ' + p.loai).toLowerCase().includes(kw)));
   if (sortBy === 'asc') ps.sort((a, b) => price(a) - price(b));
   if (sortBy === 'desc') ps.sort((a, b) => price(b) - price(a));
   if (sortBy === 'off') ps.sort((a, b) => off(b) - off(a));
   $('#grid').innerHTML = (ps.slice(0, LIMIT).map(card).join('') || '<p class="empty" style="grid-column:1/-1">Không tìm thấy sản phẩm phù hợp.</p>') + (ps.length > LIMIT ? `<div style="grid-column:1/-1;text-align:center;padding:12px 0"><button class="btn btn-sale" type="button" data-more>Xem thêm (còn ${ps.length - LIMIT} sản phẩm)</button></div>` : '');
-  $('#count').textContent = `${ps.length} sản phẩm`;
+  $('#count').textContent = `${ps.length} sản phẩm` + (brand !== 'all' ? ` · ${brand}` : '');
   $('#dealGrid').innerHTML = [...DATA].filter(p => !soldOut(p) && off(p)).sort((a, b) => off(b) - off(a)).slice(0, 4).map(card).join('');
 }
 const CATART = {'Áo khoác':'coat','Đầm váy':'dress','Áo':'tee','Quần':'jeans','Giày dép':'sneaker','Phụ kiện':'bag'};
 function paintCats() {
+  const bs = ['all', ...new Set(DATA.map(p => p.hang).filter(Boolean))];
+  $('#brands').innerHTML = bs.map(b => `<button class="fb" type="button" data-brand="${esc(b)}" aria-pressed="${b === brand}">${b === 'all' ? 'Tất cả hãng' : esc(b)}<small>${b === 'all' ? DATA.length : DATA.filter(p => p.hang === b).length}</small></button>`).join('');
   const cs = cats();
   $('#cats').innerHTML = cs.map(c => `<button class="fb" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}">${c === 'all' ? 'Tất cả' : esc(c)}</button>`).join('');
   $('#catIcons').innerHTML = cs.filter(c => c !== 'all').map(c => { const p = DATA.find(x => x.loai === c) || {}; const h = CATART[c] || p.hinh || 'tee'; return `<button class="ic" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}"><i>${art({hinh: h, mauve: '#8c1a11'}, true)}</i>${esc(c)}</button>`; }).join('');
@@ -666,6 +674,7 @@ document.addEventListener('click', e => {
   const dl = e.target.closest('[data-del]'); if (dl) { order.delete(dl.dataset.del); save(); paintOrder(); return; }
   const d = e.target.closest('[data-dec]'); if (d) { const o = order.get(d.dataset.dec); o.q--; if (o.q <= 0) order.delete(d.dataset.dec); save(); paintOrder(); return; }
   if (e.target.closest('[data-more]')) { LIMIT += 60; render(); return; }
+  const br = e.target.closest('[data-brand]'); if (br) { if (br.tagName === 'A') e.preventDefault(); brand = (brand === br.dataset.brand && brand !== 'all') ? 'all' : br.dataset.brand; LIMIT = 60; if (cat !== 'all' && !cats().includes(cat)) cat = 'all'; paintCats(); render(); $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); return; }
   const f = e.target.closest('[data-cat]'); if (f) { LIMIT = 60; cat = (cat === f.dataset.cat && cat !== 'all') ? 'all' : f.dataset.cat; paintCats(); render(); $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); return; }
   if (e.target.closest('[data-open]')) { if (!cnt()) { $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); say('Chọn sản phẩm trước nhé'); return; } open($('#orderDlg')); }
 });
