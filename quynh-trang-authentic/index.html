@@ -571,7 +571,7 @@ const sel = {};
 const picks = ma => sel[ma] || (sel[ma] = {size: '', mau: ''});
 
 /* hiển thị */
-let cat = 'all', brand = 'all', kw = '', sortBy = 'def', LIMIT = 60;
+let focusMa = '', cat = 'all', brand = 'all', kw = '', sortBy = 'def', LIMIT = 60;
 const cats = () => ['all', ...new Set(DATA.filter(p => brand === 'all' || p.hang === brand).map(p => p.loai).filter(Boolean))];
 function card(p) {
   const s = sizesOf(p), m = mauOf(p), het = soldOut(p), d = off(p), pk = picks(p.ma), em = pk.mau || m[0] || '';
@@ -589,6 +589,7 @@ function render() {
   if (sortBy === 'asc') ps.sort((a, b) => price(a) - price(b));
   if (sortBy === 'desc') ps.sort((a, b) => price(b) - price(a));
   if (sortBy === 'off') ps.sort((a, b) => off(b) - off(a));
+  if (focusMa) { const i = ps.findIndex(p => p.ma === focusMa); if (i > 0) ps.unshift(ps.splice(i, 1)[0]); }
   $('#grid').innerHTML = (ps.slice(0, LIMIT).map(card).join('') || '<p class="empty" style="grid-column:1/-1">Không tìm thấy sản phẩm phù hợp.</p>') + (ps.length > LIMIT ? `<div class="more"><button class="btn btn-line" type="button" data-more>Xem thêm · còn ${ps.length - LIMIT} sản phẩm</button></div>` : '');
   $('#count').textContent = `${ps.length} sản phẩm` + (brand !== 'all' ? ` · ${brand}` : '');
   $('#dealGrid').innerHTML = [...DATA].filter(p => !soldOut(p) && off(p)).sort((a, b) => off(b) - off(a)).slice(0, 4).map(card).join('');
@@ -701,7 +702,14 @@ $('#eb').textContent = SALE.ten + ' · order theo đợt';
 
 (async () => {
   await Promise.all([loadData(), loadRates()]);
+  /* link từ fanpage: #sp-MA (một sản phẩm), #hang-COS / #hang-Massimo-Dutti, #loai-Ao-khoac */
+  const plain = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').replace(/\s+/g, '-');
+  const hs = decodeURIComponent(location.hash.slice(1));
+  if (hs.startsWith('sp-') && byMa(hs.slice(3))) focusMa = hs.slice(3);
+  if (hs.startsWith('hang-')) { const b = [...new Set(DATA.map(p => p.hang))].find(x => plain(x) === hs.slice(5)); if (b) brand = b; }
+  if (hs.startsWith('loai-')) { const c = [...new Set(DATA.map(p => p.loai))].find(x => plain(x) === hs.slice(5)); if (c) cat = c; }
   paintRate(); paintCats(); render(); paintOrder(); tick(); setInterval(tick, 1000);
+  if (hs.startsWith('sp-') || hs.startsWith('hang-') || hs.startsWith('loai-')) setTimeout(() => { const el = focusMa ? document.querySelector(`#grid .card[data-ma="${focusMa}"]`) : $('#san-pham'); if (el) { el.scrollIntoView({behavior: 'smooth', block: 'center'}); if (focusMa) el.animate([{outline: '2px solid #111', outlineOffset: '6px'}, {outline: '2px solid transparent', outlineOffset: '6px'}], {duration: 2400, iterations: 2}); } }, 400);
   $('#maxOff').textContent = Math.max(0, ...DATA.map(off)) + '%'; $('#promoOff').textContent = Math.max(0, ...DATA.map(off));
   const withImg = DATA.filter(p => p.anh && !soldOut(p)).sort((a, b) => off(b) - off(a));
   const pickL = l => withImg.find(p => p.loai === l);
