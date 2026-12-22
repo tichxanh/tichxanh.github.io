@@ -397,7 +397,6 @@ select#sort{appearance:none;-webkit-appearance:none;background:transparent url("
 
 <footer class="foot">
   <div class="wrap">
-    <div id="rate"></div>
     <p><b>Quynh Trang Authentic</b> · Giá hiển thị chưa gồm cước +kg, shop xác nhận lại khi chốt. Trang giới thiệu sản phẩm và nhận đặt hàng qua tin nhắn, không thanh toán trực tuyến trên web. · <a href="https://m.me/authenticquynhtrang" target="_blank" rel="noopener">Messenger</a> · <a href="https://web.facebook.com/authenticquynhtrang/" target="_blank" rel="noopener">Facebook</a> · Thiết kế bởi <a href="https://tichxanh.github.io/" target="_blank" rel="noopener">Tích Xanh</a></p>
   </div>
 </footer>
@@ -448,7 +447,7 @@ select#sort{appearance:none;-webkit-appearance:none;background:transparent url("
 (() => {
 /* ================= CẤU HÌNH (shop sửa ở đây) ================= */
 const SHOP  = { ten: 'Quynh Trang Authentic', zalo: 'https://zalo.me/0915506709', messenger: 'https://m.me/authenticquynhtrang', demo: false };
-const SALE  = { ten: 'Sale COS Úc, COS Ba Lan & Massimo Dutti', han: '2026-12-25T23:59:00+07:00', cong: 100000, coc: 50, lamTron: 1000 };   /* giá bán = giá web × tỷ giá bán chuyển khoản VCB + cong (đ/sản phẩm) + kg (báo khi hàng về) */
+const SALE  = { ten: 'Sale COS Úc, COS Ba Lan & Massimo Dutti', han: '2026-12-25T23:59:00+07:00', cong: 100000, coc: 50, lamTron: 1000 };
 const RATE_DU_PHONG = { USD: 26030, KRW: 20.12, JPY: 166.7, CNY: 3945, EUR: 28956, GBP: 34335, AUD: 17127, PLN: 6473 };   /* tỷ giá bán VCB 30/11/2026 (AUD 20/12/2026; PLN 21/12/2026 quy đổi qua EUR vì VCB không niêm yết PLN), dùng khi không lấy được tỷ giá */
 const PLN_MOI_EUR = 4.4254;   /* 1 EUR = 4,4254 PLN (giá giữa thị trường, Wise 21/12/2026). VCB không có PLN nên tỷ giá bán PLN = tỷ giá bán EUR của VCB ÷ số này */
 const SHEET_CSV = 'products.csv';
@@ -538,13 +537,7 @@ const oldPrice = p => p.gia_cu ? vnd(p, +p.gia_cu) : 0;
 const off = p => oldPrice(p) > price(p) ? Math.round((1 - price(p) / oldPrice(p)) * 100) : 0;
 const gocTxt = p => `${(+p.gia_goc).toLocaleString('en-US', {maximumFractionDigits: 2})} ${p.tien}`;
 
-function paintRate() {
-  if (!$('#rate')) return;
-  const cur = ['USD', 'EUR', 'AUD', 'PLN', 'KRW', 'JPY', 'CNY'].filter(k => RATE[k]);
-  $('#rate').innerHTML = `<span class="tg ${rateState === 'live' ? 'live' : 'warn'}">${rateState === 'live' ? '● Tỷ giá bán ' + (rateSrc || '') + (rateTime ? ' · ' + rateTime : '') : 'Tỷ giá tạm tính'}</span>` +
-    cur.map(k => `<span><b>1 ${k}</b> = ${Math.round(RATE[k]).toLocaleString('vi-VN')}đ</span>`).join('') +
-    `<span class="tg">+${SALE.cong.toLocaleString('vi-VN')}đ/sản phẩm · +kg</span>`;
-}
+function paintRate() {}   /* không hiển thị tỷ giá, cách tính trên web */
 
 /* dữ liệu */
 let DATA = [];
