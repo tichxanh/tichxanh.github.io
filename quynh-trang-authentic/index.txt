@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Quynh Trang Authentic – Order hàng hiệu bền vững, cao cấp giá sale</title>
+<meta name="description" content="Quynh Trang Authentic: săn deal, nhận order Massimo Dutti, Cos, Reserved, Lacoste… uy tín, chất lượng. Chọn size, gửi đơn qua Zalo, Messenger.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tichxanh.github.io/quynh-trang-authentic/">
+<meta property="og:type" content="website"><meta property="og:title" content="Quynh Trang Authentic – Order hàng hiệu giá sale"><meta property="og:description" content="Massimo Dutti, Cos, Reserved, Lacoste… order uy tín. Chọn size, gửi đơn qua Zalo, Messenger."><meta property="og:image" content="https://tichxanh.github.io/quynh-trang-authentic/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://tichxanh.github.io/quynh-trang-authentic/">
+<meta name="theme-color" content="#f4f3f1">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f3f1; --paper:#ffffff; --soft:#ebe9e6; --tile:#e6e3df; --line:#dcd9d4;
+  --ink:#111111; --ink2:#3a3a3a; --muted:#7a7772; --sale:#111111; --red:#b3261e;
+  --ease:cubic-bezier(.22,.61,.36,1); --ease2:cubic-bezier(.65,0,.35,1);
+  --r:6px; --wrap:1320px;
+  --fh:'Archivo','Inter',system-ui,sans-serif; --fb:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--fb);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(16px,3.2vw,40px)}
+::selection{background:#111;color:#fff}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 26px;border-radius:2px;background:var(--ink);color:#fff;text-decoration:none;font:600 12.5px/1 var(--fb);letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--ink);transition:background .35s var(--ease),color .35s var(--ease),transform .35s var(--ease)}
+.btn:hover{background:#2b2b2b}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn-line,.btn.ghost{background:transparent;color:var(--ink)}
+.btn-line:hover,.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn-sale{background:var(--ink);color:#fff}
+.btn-z{background:#0068ff;border-color:#0068ff}.btn-z:hover{background:#0057d6}
+.btn-m{background:transparent;color:var(--ink)}
+.btn b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.18);font-size:11px}
+.btn-line b{background:var(--soft)}
+.arrow{display:inline-block;transition:transform .35s var(--ease)}
+.btn:hover .arrow{transform:translateX(4px)}
+
+/* ---------- announcement + header ---------- */
+.ann{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;overflow:hidden;white-space:nowrap}
+.ann .track{display:inline-flex;gap:48px;padding:9px 0;animation:marq 38s linear infinite}
+.ann span{opacity:.9}
+.ann b{font-weight:600}
+@keyframes marq{to{transform:translateX(-50%)}}
+.hd{position:sticky;top:0;z-index:40;background:rgba(244,243,241,.72);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .4s,background .4s}
+.hd.scrolled{background:rgba(255,255,255,.9);border-bottom-color:var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:22px;height:68px}
+.logo{display:flex;flex-direction:column;line-height:1;text-decoration:none;margin-right:auto}
+.logo b{font:800 19px/1 var(--fh);letter-spacing:.06em;text-transform:uppercase}
+.logo small{font-size:9.5px;letter-spacing:.42em;color:var(--muted);margin-top:4px;text-transform:uppercase}
+.nav{display:flex;gap:26px}
+.nav a,.nav button{font-size:12.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;position:relative;padding:6px 0}
+.nav a::after,.nav button::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav a:hover::after,.nav button:hover::after{transform:scaleX(1);transform-origin:left}
+.search{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:6px 2px;width:210px;transition:border-color .3s,width .45s var(--ease)}
+.search:focus-within{border-color:var(--ink);width:260px}
+.search svg{width:16px;height:16px;flex:none;opacity:.6}
+.search input{border:0;background:none;outline:none;width:100%;font-size:13.5px}
+.cd-chip{font-size:12px;color:var(--muted);white-space:nowrap}
+.cd-chip b{color:var(--ink);font-weight:600}
+.cartbtn{position:relative;display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.cartbtn svg{width:20px;height:20px}
+.cnt{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:0;transition:transform .3s var(--ease)}
+.bump .cnt,.cartbtn.bump .cnt{animation:pop .45s var(--ease)}
+@keyframes pop{40%{transform:scale(1.35)}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:#ecebe8}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;min-height:min(78vh,720px);gap:24px}
+.hero-txt{padding:56px 0;position:relative;z-index:2}
+.tag{display:inline-block;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.hero h1{font:800 clamp(40px,6.2vw,88px)/1.04 var(--fh);letter-spacing:-.02em;text-transform:uppercase}
+.hero h1 .ln{display:block;overflow:hidden;padding-top:.12em;margin-top:-.08em}
+.hero h1 .ln>span{display:block;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero p{max-width:380px;color:var(--ink2);margin:26px 0 34px;font-size:15.5px;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fade 1s .65s var(--ease) forwards}
+.hero .stats{display:flex;gap:36px;margin-top:46px;opacity:0;animation:fade 1s .8s var(--ease) forwards}
+.hero .stats b{display:block;font:700 28px/1 var(--fh)}
+.hero .stats small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+@keyframes rise{to{transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero-art{position:relative;height:100%;min-height:520px;align-self:stretch}
+.hero-art .c{position:absolute;overflow:hidden;background:var(--tile);border-radius:var(--r);opacity:0;animation:fade 1.2s var(--ease) forwards}
+.hero-art .c img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:unzoom 2.4s var(--ease) forwards}
+.hero-art .hc1{right:0;top:0;bottom:0;width:62%;border-radius:0;animation-delay:.15s}
+.hero-art .hc2{left:4%;top:12%;width:34%;height:42%;animation-delay:.45s}
+.hero-art .hc3{left:12%;bottom:8%;width:30%;height:36%;animation-delay:.6s}
+@keyframes unzoom{to{transform:scale(1)}}
+
+/* ---------- category tiles ---------- */
+.sec{padding:clamp(56px,7vw,96px) 0 0}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.sec-h h2{font:800 clamp(24px,2.6vw,34px)/1.12 var(--fh);letter-spacing:-.01em;text-transform:uppercase}
+.sec-h p{color:var(--muted);font-size:14px;margin-top:8px}
+.sec-h.center{flex-direction:column;align-items:center;text-align:center}
+.va{font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+.icons{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;padding-top:14px}
+.ic{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:var(--r);background:var(--tile);text-align:left;isolation:isolate}
+.ic i{position:absolute;inset:0;z-index:-1}
+.ic i img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.ic::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.38),transparent 46%);z-index:-1}
+.ic:hover i img{transform:scale(1.06)}
+.ic .lb{position:absolute;left:16px;bottom:14px;color:#fff}
+.ic .lb b{display:block;font:800 17px/1.05 var(--fh);letter-spacing:.04em;text-transform:uppercase}
+.ic .lb small{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+.ic[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:3px}
+
+/* ---------- info strip ---------- */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip>div{padding:28px clamp(16px,2.4vw,32px)}
+.strip>div+div{border-left:1px solid var(--line)}
+.strip h3{font:700 13px/1.2 var(--fb);letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.strip small{display:block;color:var(--ink2);font-size:13.5px;line-height:1.7}
+.strip .big{font-weight:700;color:var(--ink)}
+.fs{display:flex;gap:8px;margin-top:12px}
+.fs span{display:grid;place-items:center;min-width:54px;padding:8px 6px;background:var(--paper);border:1px solid var(--line);border-radius:2px;font:700 20px/1 var(--fh);font-variant-numeric:tabular-nums}
+.fs small{display:block;font:500 9.5px/1 var(--fb);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+
+/* ---------- filters ---------- */
+.toolbar{position:sticky;top:68px;z-index:20;background:rgba(244,243,241,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 0;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.chips::-webkit-scrollbar{display:none}
+.chips+.chips{margin-top:8px}
+.fb{flex:none;height:34px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:transparent;font-size:12.5px;font-weight:500;letter-spacing:.04em;transition:background .3s var(--ease),color .3s var(--ease),border-color .3s}
+.fb:hover{border-color:var(--ink)}
+.fb[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.fb small{margin-left:6px;opacity:.55;font-size:11px}
+.brands .fb{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:11.5px}
+.tb-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px}
+.count{font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+select#sort{appearance:none;-webkit-appearance:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23111' stroke-width='1.3'/%3E%3C/svg%3E") no-repeat right 2px center;border:0;border-bottom:1px solid var(--line);padding:6px 20px 6px 2px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+
+/* ---------- product grid / card ---------- */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 16px}
+.card{display:flex;flex-direction:column;animation:cardIn .8s var(--ease) both}
+.grid .card:nth-child(4n+2){animation-delay:.06s}.grid .card:nth-child(4n+3){animation-delay:.12s}.grid .card:nth-child(4n+4){animation-delay:.18s}
+@keyframes cardIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.card .ph{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--tile);border-radius:var(--r)}
+.card .ph img,.card .ph svg{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),opacity .6s}
+.card:hover .ph img{transform:scale(1.045)}
+.badge{position:absolute;left:10px;top:10px;background:var(--ink);color:#fff;font-size:11px;font-weight:600;letter-spacing:.06em;padding:4px 8px;border-radius:2px}
+.src{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.86);backdrop-filter:blur(6px);font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 8px;border-radius:2px}
+.cb{display:flex;flex-direction:column;gap:6px;padding-top:12px;flex:1}
+.brand{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.card h3{font-size:14px;font-weight:500;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-size:15px;font-weight:700;letter-spacing:.01em}
+.price s{font-size:12.5px;color:var(--muted)}
+.kg{font-size:11px;color:var(--muted)}
+.orig{font-size:11.5px;color:var(--muted)}
+.lk{color:var(--ink2);text-underline-offset:3px}
+.lbl{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:4px 0 5px}
+.opts{display:flex;flex-wrap:wrap;gap:5px}
+.sz,.mc{min-width:34px;height:30px;padding:0 9px;border:1px solid var(--line);border-radius:2px;font-size:11.5px;background:var(--paper);transition:background .25s,color .25s,border-color .25s}
+.sz:hover:not(:disabled),.mc:hover:not(:disabled){border-color:var(--ink)}
+.sz[aria-pressed=true],.mc[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sz:disabled{color:#b9b5af;background:transparent;text-decoration:line-through}
+.card .add{margin-top:auto;width:100%;min-height:42px;font-size:11.5px}
+.cb>.add{margin-top:10px}
+.soldout .ph{filter:grayscale(1);opacity:.6}
+.empty{color:var(--muted);text-align:center;padding:40px 0}
+.more{grid-column:1/-1;text-align:center;padding:18px 0 0}
+
+/* ---------- editorial banner ---------- */
+.edit{margin-top:clamp(64px,8vw,110px);background:#e9e7e3;position:relative;overflow:hidden}
+.edit .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:420px;gap:24px}
+.edit h2{font:800 clamp(30px,3.8vw,52px)/1.1 var(--fh);text-transform:uppercase;letter-spacing:-.015em}
+.edit p{color:var(--ink2);margin:18px 0 28px;max-width:380px}
+.edit .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;height:100%;padding:28px 0}
+.edit .pics i{border-radius:var(--r);overflow:hidden;background:var(--tile);min-height:300px}
+.edit .pics i:nth-child(2){margin-top:46px}
+.edit .pics img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- how / trust / newsletter / footer ---------- */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:clamp(56px,7vw,90px)}
+.trust>div{display:flex;gap:14px;align-items:flex-start;padding:26px 20px}
+.trust>div+div{border-left:1px solid var(--line)}
+.trust svg{width:22px;height:22px;flex:none;stroke:var(--ink)}
+.trust b{display:block;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.trust small{color:var(--muted);font-size:13px}
+.how{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--ink)}
+.how summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:22px 0;font:800 20px/1 var(--fh);text-transform:uppercase}
+.how summary::-webkit-details-marker{display:none}
+.how summary::after{content:"+";font:300 28px/1 var(--fb);transition:transform .4s var(--ease)}
+.how[open] summary::after{transform:rotate(45deg)}
+.how ol{padding:0 0 26px 20px;display:grid;gap:10px;color:var(--ink2);max-width:860px}
+.news{margin-top:clamp(56px,7vw,96px);background:var(--paper);padding:clamp(40px,5vw,64px) 0}
+.news .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.news h2{font:800 clamp(20px,2.2vw,28px)/1.1 var(--fh);text-transform:uppercase}
+.news p{color:var(--muted);margin-top:8px;font-size:14px}
+.news .row{display:flex;border:1px solid var(--ink);min-width:min(100%,440px)}
+.news .row span{flex:1;display:flex;align-items:center;padding:0 16px;font-size:14px;color:var(--muted)}
+.news .row .btn{border:0;border-radius:0}
+.foot{padding:36px 0 120px;color:var(--muted);font-size:12.5px;line-height:1.8}
+.foot .wrap{display:grid;gap:14px}
+.foot b{color:var(--ink)}
+#rate{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px}
+#rate b{font-weight:600;color:var(--ink)}
+#rate .tg{font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:10.5px}
+#rate .tg.live{color:#1d7a46}
+
+/* ---------- hidden legacy cart column (kept for script) ---------- */
+.legacy{display:none}
+
+/* ---------- mobile order bar ---------- */
+.obar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;display:flex;gap:8px;align-items:center;background:var(--ink);color:#fff;border-radius:4px;padding:8px 8px 8px 14px;box-shadow:0 20px 40px -18px rgba(0,0,0,.55);transition:transform .5s var(--ease),opacity .5s}
+.obar.off{transform:translateY(140%);opacity:0;pointer-events:none}
+.obar .sum{flex:1;display:flex;align-items:center;gap:12px;color:#fff;text-align:left;min-width:0}
+.obar .cnt{background:#fff;color:var(--ink)}
+.obar .sum span:last-child{min-width:0}
+.obar b{display:block;font-size:14px}
+.obar small{display:block;font-size:11.5px;opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.obar .btn{background:#fff;color:var(--ink);border-color:#fff;min-height:40px;padding:0 18px}
+@media (min-width:1025px){.obar{left:auto;right:24px;bottom:24px;width:420px}}
+
+/* ---------- dialogs ---------- */
+.dlg{position:fixed;inset:0;z-index:60;background:rgba(17,17,17,.42);backdrop-filter:blur(3px);display:flex;justify-content:flex-end;animation:dimIn .35s var(--ease)}
+@keyframes dimIn{from{opacity:0}}
+.sheet{width:min(480px,100%);height:100%;background:var(--paper);display:flex;flex-direction:column;animation:slideIn .55s var(--ease)}
+@keyframes slideIn{from{transform:translateX(100%)}}
+.sh-h{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.sh-h h3,.card-s h3{font:800 18px/1 var(--fh);text-transform:uppercase;letter-spacing:.02em}
+.x{font-size:26px;line-height:1;width:36px;height:36px;transition:transform .4s var(--ease)}
+.x:hover{transform:rotate(90deg)}
+.sh-b{flex:1;overflow:auto;padding:8px 24px 20px}
+.sh-f{border-top:1px solid var(--line);padding:18px 24px calc(18px + env(safe-area-inset-bottom));display:grid;gap:12px;background:var(--paper)}
+.oi{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--soft)}
+.oi .th{width:64px;aspect-ratio:3/4;border-radius:3px;overflow:hidden;background:var(--tile)}
+.oi .th img,.oi .th svg{width:100%;height:100%;object-fit:cover}
+.oi b{display:block;font-size:13.5px;font-weight:600}
+.oi span span{display:block;font-size:12px;color:var(--muted)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:2px}
+.qty button{width:30px;height:30px}
+.qty output{min-width:22px;text-align:center;font-size:13px}
+.del{color:var(--muted)}
+.fld{display:grid;gap:7px;margin-top:16px}
+.fld>span{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.fld input,.fld textarea{border:0;border-bottom:1px solid var(--line);padding:9px 0;background:transparent;outline:none;transition:border-color .3s;resize:vertical}
+.fld input:focus,.fld textarea:focus{border-color:var(--ink)}
+.fld .bad{border-color:var(--red)}
+.req,.err{color:var(--red)}
+.err{font-size:12px}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink);border-radius:2px;overflow:hidden}
+.seg button{height:40px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;transition:background .3s,color .3s}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.tot{display:grid;gap:6px}
+.tot>div{display:flex;justify-content:space-between;font-size:13.5px}
+.tot .big{font-size:15px;font-weight:700}
+.tot small{color:var(--muted);font-size:11.5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.two .btn{padding:0 10px;font-size:11px}
+.hint{color:var(--muted);font-size:11.5px}
+#sendDlg{justify-content:center;align-items:center;padding:16px}
+.card-s{width:min(460px,100%);max-height:92vh;overflow:auto;background:var(--paper);border-radius:4px;padding:26px;display:grid;gap:12px;animation:fade .5s var(--ease)}
+.card-s p{font-size:12.5px;color:var(--muted)}
+.msgbox{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);padding:14px;font-size:13px;max-height:220px;overflow:auto;user-select:all}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:2px;font-size:13px;letter-spacing:.02em;opacity:0;pointer-events:none;transition:opacity .4s var(--ease),transform .4s var(--ease);z-index:70;max-width:86vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- reveal on scroll ---------- */
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+[data-reveal].in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){.nav{display:none}.cd-chip{display:none}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;min-height:0;padding-bottom:0}
+  .hero-txt{padding:40px 0 8px}
+  .hero-art{min-height:420px;margin:0 calc(-1*clamp(16px,3.2vw,40px))}
+  .hero-art .hc1{width:64%}
+  .strip,.trust{grid-template-columns:1fr}
+  .strip>div+div,.trust>div+div{border-left:0;border-top:1px solid var(--line)}
+  .edit .wrap{grid-template-columns:1fr;padding-top:44px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 10px}
+  .search{width:140px}.search:focus-within{width:170px}
+  .icons{grid-template-columns:repeat(3,1fr);gap:8px}
+  .toolbar{top:60px}.hd .wrap{height:60px;gap:14px}
+  .cartbtn .t{display:none}
+  .sz,.mc{height:28px;min-width:30px;padding:0 7px;font-size:11px}
+}
+@media (max-width:480px){.search{display:none}.icons{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:14px 16px 4px}.icons::-webkit-scrollbar{display:none}.ic{flex:0 0 40%;scroll-snap-align:start}.hero .stats{gap:22px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none}.hero h1 .ln>span{transform:none}}
+</style>
+
+</head>
+<body>
+<div class="ann" aria-hidden="true"><div class="track"><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Úc · COS Ba Lan · Massimo Dutti Tây Ban Nha</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Úc · COS Ba Lan · Massimo Dutti Tây Ban Nha</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span></div></div>
+
+<header class="hd" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Quynh Trang Authentic"><b>Quynh Trang</b><small>Authentic</small></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#san-pham">Sản phẩm</a>
+      <a href="#san-pham" data-brand="Massimo Dutti">Massimo Dutti</a>
+      <a href="#san-pham" data-brand="COS">COS</a>
+      <a href="#deals">Giảm sâu</a>
+      <a href="#huong-dan">Lưu ý</a>
+    </nav>
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Tìm sản phẩm…" aria-label="Tìm sản phẩm"></label>
+    <div class="cd-chip">Chốt đơn còn <b id="cd">--</b></div>
+    <button class="cartbtn" type="button" data-open aria-label="Đơn của tôi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="t">Đơn</span><span class="cnt" id="oc2">0</span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-txt">
+      <span class="tag" id="eb">Sale</span>
+      <h1><span class="ln"><span>Hàng hiệu</span></span><span class="ln"><span>chính hãng</span></span><span class="ln"><span>giá sale</span></span></h1>
+      <p>Order COS và Massimo Dutti tận web hãng. Chọn size, gửi đơn qua Zalo, Quynh Trang chốt và mua giúp bạn.</p>
+      <div class="ctas"><a class="btn" href="#san-pham">Mua ngay <span class="arrow">→</span></a><a class="btn ghost" href="#deals">Giảm sâu nhất</a></div>
+      <div class="stats"><div><b id="maxOff">0%</b><small>Giảm đến</small></div><div><b id="nTotal">0</b><small>Mẫu đang sale</small></div><div><b><span id="nCoc">50</span>%</b><small>Cọc khi chốt</small></div></div>
+    </div>
+    <div class="hero-art" id="heroArt" aria-hidden="true"></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="icons" id="catIcons" role="group" aria-label="Loại hàng" data-reveal></div>
+</div>
+
+<section class="sec" data-reveal>
+  <div class="wrap">
+    <div class="strip">
+      <div><h3>Ưu đãi có hạn</h3><small>Giá sale theo đợt, hết hạn web tự cập nhật.</small><div class="fs" id="fs"><span>00<small>giờ</small></span><span>00<small>phút</small></span><span>00<small>giây</small></span></div></div>
+      <div><h3>Đặt hàng 3 bước</h3><small>1. Chọn size, thêm vào đơn<br>2. Gửi đơn qua Zalo cho shop<br>3. Cọc <b class="big"><span id="coc2">50</span>%</b>, shop order giúp bạn</small></div>
+      <div><h3>Giá +kg</h3><small>Giá hiển thị chưa gồm cước. Hàng về báo <b class="big">kg thực tế</b>, cước tính theo nước mua hàng.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="deals" class="sec">
+  <div class="wrap">
+    <div class="sec-h" data-reveal><div><h2>Giảm sâu nhất</h2><p>Những mẫu đang có mức giảm cao nhất</p></div><a class="va" href="#san-pham">Xem tất cả</a></div>
+    <div class="grid" id="dealGrid"></div>
+  </div>
+</section>
+
+<section class="edit" data-reveal>
+  <div class="wrap">
+    <div><h2>Tối giản.<br>Bền vững.<br>Mặc mỗi ngày.</h2><p>Những thiết kế vượt mùa từ COS và Massimo Dutti, chất liệu len, cashmere, linen cao cấp, nay ở mức giá sale.</p><a class="btn ghost" href="#san-pham">Khám phá bộ sưu tập</a></div>
+    <div class="pics" id="editPics"></div>
+  </div>
+</section>
+
+<section id="san-pham" class="sec">
+  <div class="wrap">
+    <div class="sec-h center" data-reveal><h2>Tất cả sản phẩm</h2><p>Chọn hãng, loại hàng và size ngay trên từng sản phẩm</p></div>
+    <div class="toolbar">
+      <div class="chips brands" id="brands" role="group" aria-label="Lọc theo hãng"></div>
+      <div class="chips" id="cats" role="group" aria-label="Lọc theo loại"></div>
+      <div class="tb-row"><p class="count" id="count"></p><select id="sort" aria-label="Sắp xếp"><option value="def">Nổi bật</option><option value="asc">Giá tăng dần</option><option value="desc">Giá giảm dần</option><option value="off">Giảm sâu nhất</option></select></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="trust" data-reveal>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Authentic</b><small>Order từ web chính hãng</small></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M6 8h12l2 12H4z"/><circle cx="12" cy="5" r="2"/></svg><span><b>Báo kg thực tế</b><small>Cước theo nước mua hàng</small></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M4 5h16v11H9l-5 4z"/></svg><span><b>Hỗ trợ Zalo</b><small>0915 506 709</small></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M3 8h18v8H3z"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></svg><span><b>Tư vấn size</b><small>Mỗi hãng một bảng size</small></span></div>
+  </div>
+
+  <details class="how" id="huong-dan"><summary>Lưu ý đặt hàng</summary>
+    <ol>
+      <li>Giá hiển thị là giá bán, <b>chưa gồm cước vận chuyển về VN (+kg)</b>.</li>
+      <li>Khi hàng về, shop báo <b>cân nặng thực tế</b>. Cước tính theo <b>đơn giá kg của nước mua hàng</b>, shop báo cụ thể khi chốt.</li>
+      <li>Chốt đơn: cọc <b>50%</b> giá trị tạm tính, phần còn lại + cước kg thanh toán khi hàng về.</li>
+      <li>Ảnh, size và màu lấy theo trang web của hãng tại thời điểm shop đăng. Bấm <b>Xem trên web hãng</b> để xem size còn hàng mới nhất, shop xác nhận lại khi chốt đơn.</li>
+      <li>Mỗi hãng một bảng size khác nhau, chưa chắc size hãy nhắn Zalo shop để được tư vấn.</li>
+    </ol>
+  </details>
+</div>
+
+<section class="news" data-reveal>
+  <div class="wrap">
+    <div><h2>Nhận báo sale qua Zalo</h2><p>Đợt sale mới, hàng về sớm và mã ưu đãi riêng.</p></div>
+    <div class="row"><span>Zalo 0915 506 709</span><a class="btn" href="https://zalo.me/0915506709" target="_blank" rel="noopener">Nhắn ngay</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div id="rate"></div>
+    <p><b>Quynh Trang Authentic</b> · Giá hiển thị chưa gồm cước +kg, shop xác nhận lại khi chốt. Trang giới thiệu sản phẩm và nhận đặt hàng qua tin nhắn, không thanh toán trực tuyến trên web. · <a href="https://m.me/authenticquynhtrang" target="_blank" rel="noopener">Messenger</a> · <a href="https://web.facebook.com/authenticquynhtrang/" target="_blank" rel="noopener">Facebook</a> · Thiết kế bởi <a href="https://tichxanh.github.io/" target="_blank" rel="noopener">Tích Xanh</a></p>
+  </div>
+</footer>
+
+<div class="legacy" aria-hidden="true"><span id="promoS"></span><span id="promoOff"></span><span id="sideCnt"></span><span id="cN"></span><div id="cartList"></div><b id="cSub"></b><b id="cCoc"></b><span id="cCocP"></span></div>
+
+<div class="obar off" id="obar" role="region" aria-label="Đơn đang chọn">
+  <button class="sum" type="button" data-open><span class="cnt" id="oc">0</span><span><b id="ot">0đ</b><small id="on"></small></span></button>
+  <button class="btn" type="button" data-open>Gửi đơn</button>
+</div>
+
+<div class="dlg" id="orderDlg" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="oTitle">
+    <div class="sh-h"><h3 id="oTitle">Đơn của bạn</h3><button class="x" type="button" data-close aria-label="Đóng">×</button></div>
+    <div class="sh-b">
+      <div id="ol"></div>
+      <div class="fld"><span>Nhận hàng</span><div class="seg" id="mode"><button type="button" aria-pressed="true" data-v="Giao tận nơi">Giao tận nơi</button><button type="button" aria-pressed="false" data-v="Nhận tại shop">Nhận tại shop</button></div></div>
+      <label class="fld"><span>Số điện thoại <b class="req">*</b></span><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="VD: 0912 345 678"><small class="err" id="phErr" hidden>Nhập số điện thoại 10 số để shop liên hệ chốt đơn.</small></label>
+      <label class="fld"><span id="whLbl">Địa chỉ nhận hàng</span><input id="wh" autocomplete="street-address" placeholder="VD: 12 Lê Lợi, Quận 1"></label>
+      <label class="fld"><span>Ghi chú</span><textarea id="nt" rows="2" placeholder="VD: cần tư vấn size, nhận trước 20/12"></textarea></label>
+    </div>
+    <div class="sh-f">
+      <div class="tot">
+        <div><span>Tạm tính</span><b id="tSub">0đ</b></div>
+        <div class="big"><span>Cọc khi chốt (<span id="tCocP">50</span>%)</span><span class="coc" id="tCoc">0đ</span></div>
+        <small id="tNote">Giá +kg: chưa gồm cước vận chuyển, hàng về báo kg thực tế. Shop xác nhận lại khi chốt.</small>
+      </div>
+      <div class="two"><button class="btn btn-line" type="button" id="ask">💬 Gửi shop tư vấn</button><button class="btn btn-sale" type="button" id="next">Lên đơn chốt ›</button></div><small class="hint">Chưa chắc size, giá hay hàng về? Bấm <b>Gửi shop tư vấn</b>. Muốn đặt luôn thì bấm <b>Lên đơn chốt</b>.</small>
+    </div>
+  </div>
+</div>
+
+<div class="dlg" id="sendDlg" hidden>
+  <div class="card-s" role="dialog" aria-modal="true" aria-labelledby="sTitle">
+    <h3 id="sTitle">Gửi đơn cho shop chốt</h3>
+    <div class="msgbox" id="msgTxt"></div>
+    <button class="btn btn-line" type="button" id="copyZ"><b>1</b>&nbsp;Chép tin nhắn</button>
+    <a class="btn btn-z" id="goZl" href="#" rel="noopener"><b>2</b>&nbsp;Mở Zalo của shop</a>
+    <a class="btn btn-m" id="goMs" href="#" rel="noopener">Hoặc nhắn qua Messenger</a>
+    <p>Zalo: chép tin nhắn → mở Zalo → nhấn giữ ô chat → Dán → Gửi. Messenger sẽ điền sẵn nội dung đơn.</p>
+    <p id="demoNote"><b>Bản xem thử:</b> số Zalo và Page Messenger ở đây là mẫu, shop thật sẽ nhận đơn ở kênh của mình.</p>
+    <button class="btn btn-line" type="button" data-close>Đóng</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+/* ================= CẤU HÌNH (shop sửa ở đây) ================= */
+const SHOP  = { ten: 'Quynh Trang Authentic', zalo: 'https://zalo.me/0915506709', messenger: 'https://m.me/authenticquynhtrang', demo: false };
+const SALE  = { ten: 'Sale COS Úc, COS Ba Lan & Massimo Dutti', han: '2026-12-25T23:59:00+07:00', phi: 8, coc: 50, lamTron: 1000 };
+const RATE_DU_PHONG = { USD: 26030, KRW: 20.12, JPY: 166.7, CNY: 3945, EUR: 28956, GBP: 34335, AUD: 17127, PLN: 6473 };   /* tỷ giá bán VCB 30/11/2026 (AUD 20/12/2026; PLN 21/12/2026 quy đổi qua EUR vì VCB không niêm yết PLN), dùng khi không lấy được tỷ giá */
+const PLN_MOI_EUR = 4.4254;   /* 1 EUR = 4,4254 PLN (giá giữa thị trường, Wise 21/12/2026). VCB không có PLN nên tỷ giá bán PLN = tỷ giá bán EUR của VCB ÷ số này */
+const SHEET_CSV = 'products.csv';
+const HAN_HANG = { 'cos.com (Nhật Bản)': '2026-11-30T21:59:00+07:00', 'cos.com (Ba Lan)': '2027-01-25T05:59:00+07:00' };   /* hạn riêng từng hãng: quá hạn thì sản phẩm hãng đó tự ẩn khỏi web */   /* link Google Sheet đã "Xuất bản lên web" dạng CSV. Để trống = dùng dữ liệu mẫu bên dưới */
+/* Dữ liệu mẫu, cột giống hệt Google Sheet. hinh/mauve chỉ dùng để vẽ hình minh hoạ khi chưa có ảnh thật */
+const MAU = [
+ {ma:'M02',link:'https://www.massimodutti.com/es/100-wool-striped-knit-polo-l05616595?pelement=62769715&colorId=809&style=0',ten:'Polo len 100% kẻ sọc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'S,M,L,XL',het_size:'',mau:'Xám',anh:'https://static.massimodutti.net/assets/public/d722/2eed/3c3543108676/1d8e305f4d9b/05616595809-o1/05616595809-o1.jpg?ts=1786442635900&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#8c9096'},
+ {ma:'M03',link:'https://www.massimodutti.com/es/turtleneck-knit-sweater-l05710585?pelement=62198777&colorId=720&style=0',ten:'Áo len cổ lọ',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:29.95,gia_cu:39.95,size:'XS,S,M,L',het_size:'S',mau:'Be,Xanh dương,Cam',anh:'https://static.massimodutti.net/assets/public/8837/3d5f/60f84177b989/acb370f6d6ee/05710585720-o1/05710585720-o1.jpg?ts=1781793752112&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#d8c3a5'},
+ {ma:'M04',link:'https://www.massimodutti.com/es/ribbed-striped-short-sleeve-tshirt-l06237513?pelement=64340053&colorId=800&style=0',ten:'Áo thun tay ngắn kẻ sọc gân',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'XL@Đen',mau:'Đen,Xanh dương',anh:'https://static.massimodutti.net/assets/public/2c9d/9314/6ea54c22b8d6/1dc95241d0a8/06237513800-o1/06237513800-o1.jpg?ts=1785252907243&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#2b2f3a'},
+ {ma:'M05',link:'https://www.massimodutti.com/es/buckle-detail-midi-skirt-l05272510?pelement=65162380&colorId=830&style=0',ten:'Chân váy midi khoá cài',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Đầm váy',tien:'EUR',gia_goc:49.95,gia_cu:89.95,size:'34,36,38,40,42,44',het_size:'',mau:'Nâu xám',anh:'https://static.massimodutti.net/assets/public/c75a/ec4e/7d3749948e00/018e431f9ba3/05272510830-o1/05272510830-o1.jpg?ts=1787752860684&f=auto&w=800',trang_thai:'con',hinh:'dress',mauve:'#8a7565'},
+ {ma:'M06',link:'https://www.massimodutti.com/es/100-cotton-buttonplacket-tshirt-l06260508?pelement=64264685&colorId=800&style=0',ten:'Áo thun cotton 100% có nẹp cúc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'',mau:'Đen',anh:'https://static.massimodutti.net/assets/public/d09d/629f/59e24cccb02c/90eff7f9e6be/06260508800-o1/06260508800-o1.jpg?ts=1786353126485&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#26262b'},
+ {ma:'M07',link:'https://www.massimodutti.com/es/short-sleeve-raglan-tshirt-l06871575?pelement=63984985&colorId=818&style=0',ten:'Áo thun raglan tay ngắn',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'',mau:'Xám chì,Nâu vizon,Đen',anh:'https://static.massimodutti.net/assets/public/34af/655b/a84e449d9034/c68f6a694d8c/06871575818-o1/06871575818-o1.jpg?ts=1786442653837&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#8d8f93'},
+ {ma:'M08',link:'https://www.massimodutti.com/es/striped-woolcashmere-blend-knit-vneck-sweater-l05723593?pelement=62524766&colorId=807&style=0',ten:'Áo len cổ V kẻ sọc len cashmere',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'S,M,L',het_size:'',mau:'Xám than',anh:'https://static.massimodutti.net/assets/public/f61e/2941/483a4f878f58/2923c776c791/05723593807-o1/05723593807-o1.jpg?ts=1787560370280&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#4d5156'},
+ {ma:'M09',link:'https://www.massimodutti.com/es/100-wool-funnel-neck-knit-cardigan-l05916595?pelement=62726665&colorId=555&style=0',ten:'Cardigan cổ trụ 100% len',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:49.95,gia_cu:69.95,size:'S,M,L,XL',het_size:'',mau:'Đỏ đô,Xanh rêu,Be',anh:'https://static.massimodutti.net/assets/public/6627/5134/627f49769959/d67ed3654425/05916595555-o1/05916595555-o1.jpg?ts=1783332369060&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#6e1f2b'},
+ {ma:'M10',link:'https://www.massimodutti.com/es/long-sleeve-lace-detail-tshirt-l06847203?pelement=62051921&colorId=712&style=0',ten:'Áo thun tay dài phối ren',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L',het_size:'',mau:'Kem,Nâu',anh:'https://static.massimodutti.net/assets/public/51ab/7e56/9c70430385ec/5c77929987cd/06847203712-o1/06847203712-o1.jpg?ts=1779281609153&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#efe6d6'},
+ {ma:'M11',link:'https://www.massimodutti.com/es/stretch-long-sleeve-top-l06291578?pelement=61729664&colorId=700&style=0',ten:'Áo top co giãn tay dài',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L',het_size:'',mau:'Nâu,Kem',anh:'https://static.massimodutti.net/assets/public/bfb0/f34c/66ad4f8ead79/8998f5761ec9/06291578700-o1/06291578700-o1.jpg?ts=1777992719789&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#7a5642'},
+ {ma:'M14',link:'https://www.massimodutti.com/es/pantalon-detalle-bajo-tira-abotonada-l05041502?pelement=63257579',ten:'Quần ống rộng bo gấu cài cúc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Quần',tien:'EUR',gia_goc:59.95,gia_cu:79.95,size:'34,36,38,40,42',het_size:'',mau:'Nâu topo',anh:'https://static.massimodutti.net/assets/public/bcb1/bf44/daf3413c83ef/53ef0b268851/05041502830-o1/05041502830-o1.jpg?ts=1786022140343&f=auto&w=800',trang_thai:'con',hinh:'jeans',mauve:'#5a4632'},
+ {ma:'M15',link:'https://www.massimodutti.com/es/top-tirantes-detalle-encaje-l06842609?pelement=61729656',ten:'Áo hai dây phối ren',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'XS,S,XL',mau:'Nâu',anh:'https://static.massimodutti.net/assets/public/68a7/022c/c88647a796e1/ab03f9564631/06842609722-o1/06842609722-o1.jpg?ts=1775546304927&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#5b3a2e'},
+ {ma:'M16',link:'https://www.massimodutti.com/es/pantalon-kick-flare-fit-l05027727?pelement=65540135',ten:'Quần ống loe kick flare',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Quần',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'34,36,38,40,42,44',het_size:'',mau:'Nâu chocolate',anh:'https://static.massimodutti.net/assets/public/f2ce/1ed9/39ab45f1b15c/2b2c198eaf8c/05027727717-o1/05027727717-o1.jpg?ts=1790850480121&f=auto&w=800',trang_thai:'con',hinh:'jeans',mauve:'#4a3a33'},
+ {ma:'M17',link:'https://www.massimodutti.com/es/pantalon-straight-fit-con-lino-l05088888?pelement=62900609',ten:'Quần ống đứng pha lanh',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Quần',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'34,36,38,40,42,44',het_size:'36@Xanh navy',mau:'Xanh navy,Trắng,Be',anh:'https://static.massimodutti.net/assets/public/6b45/a59e/74e143029a14/0dda5095b1f7/05088888401-o1/05088888401-o1.jpg?ts=1783608945349&f=auto&w=800',trang_thai:'con',hinh:'jeans',mauve:'#1f2433'},
+ {ma:'M01',link:'https://www.massimodutti.com/es/wool-blend-quarterzip-knit-sweater-l05695582?pelement=61737725&colorId=753&style=0',ten:'Jersey punto cổ khoá kéo pha len',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'XS,S,M,L,XL',het_size:'XL',mau:'Nâu chocolate,Kaki đậm',anh:'https://static.massimodutti.net/assets/public/70ea/8b68/46924fb7bb89/998bfb40fb94/05695582753-o1/05695582753-o1.jpg?ts=1784559495812&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#6b4a3a'},
+];
+/* ============================================================ */
+
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmt = n => Math.round(n).toLocaleString('vi-VN') + 'đ';
+const list = s => String(s || '').split(',').map(x => x.trim()).filter(Boolean);
+
+/* hình minh hoạ (khi chưa có ảnh thật) */
+const ART = {
+ tee:'<path d="M34 28 52 20q8 12 16 0l18 8 16 24-14 8-6-10v52H38V50l-6 10-14-8z"/>',
+ hoodie:'<path d="M34 30 50 22q10 14 20 0l16 8 18 28-14 8-6-12v48H36V54l-6 12-14-8z"/><path d="M46 24q14-20 28 0-14 16-28 0z" fill="rgba(0,0,0,.16)"/><rect x="46" y="78" width="28" height="14" rx="5" fill="rgba(0,0,0,.14)"/>',
+ dress:'<path d="M46 14h8l6 14 6-14h8l4 34 18 60H24l18-60z"/><path d="M42 50h36" stroke="rgba(0,0,0,.16)" stroke-width="3"/>',
+ jeans:'<path d="M34 14h52l6 98H66L60 50l-6 62H28z"/><path d="M34 26h52" stroke="rgba(0,0,0,.18)" stroke-width="3"/>',
+ sneaker:'<path d="M12 80q0-20 18-22l14 4q8-12 20-6l8 12q30 2 40 14v10H12z"/><rect x="12" y="90" width="96" height="9" rx="4.5" fill="rgba(255,255,255,.95)" stroke="rgba(0,0,0,.18)"/><path d="M50 62l12 10M58 58l12 10" stroke="rgba(0,0,0,.2)" stroke-width="3" stroke-linecap="round"/>',
+ bag:'<path d="M42 46V36q0-14 18-14t18 14v10" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="5" stroke-linecap="round"/><rect x="24" y="44" width="72" height="58" rx="8"/><rect x="36" y="58" width="48" height="10" rx="5" fill="rgba(0,0,0,.12)"/>',
+ cap:'<path d="M20 74q0-40 40-40t40 40z"/><path d="M60 74h50q4 10-10 10H60z" fill="rgba(0,0,0,.2)"/><circle cx="60" cy="32" r="4" fill="rgba(0,0,0,.25)"/>',
+ knit:'<path d="M34 26 50 18q10 10 20 0l16 8 20 40-14 6-8-14v52H36V62l-8 14-14-6z"/><path d="M50 18v22M70 18v22" stroke="rgba(0,0,0,.2)" stroke-width="3"/><rect x="57" y="20" width="6" height="22" rx="2" fill="rgba(255,255,255,.6)"/><path d="M36 104h48" stroke="rgba(0,0,0,.18)" stroke-width="4"/>',
+ coat:'<path d="M34 22 50 16l10 26 10-26 16 6 16 30-12 8-4-12v70H34V50l-4 12-12-8z"/><path d="M60 42v66" stroke="rgba(0,0,0,.2)" stroke-width="3"/><circle cx="66" cy="62" r="2.5" fill="rgba(0,0,0,.35)"/><circle cx="66" cy="80" r="2.5" fill="rgba(0,0,0,.35)"/>'
+};
+const art = (p,bare) => {
+  if (bare) return `<svg viewBox="0 0 120 130" aria-hidden="true"><g transform="translate(0 6)" fill="${p.mauve}" stroke="rgba(0,0,0,.2)" stroke-width="1.4" stroke-linejoin="round">${ART[p.hinh]||ART.tee}</g></svg>`;
+  const c = p.mauve || '#cfc6d8';
+  return `<svg viewBox="0 0 120 130" role="img" aria-label="${esc(p.ten)} (hình minh hoạ)" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g${esc(p.ma)}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6efe4"/><stop offset="1" stop-color="#e6d9c6"/></linearGradient></defs><rect width="120" height="130" fill="url(#g${esc(p.ma)})"/><circle cx="60" cy="68" r="46" fill="rgba(255,255,255,.55)"/><g transform="translate(0 6)" fill="${c}" stroke="rgba(0,0,0,.2)" stroke-width="1.4" stroke-linejoin="round">${ART[p.hinh] || ART.tee}</g></svg>`;
+};
+window.__art = ma => art(byMa(ma));
+const pic = p => p.anh ? `<img src="${esc(p.anh)}" alt="${esc(p.ten)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=window.__art('${esc(p.ma)}')">` : art(p);
+
+/* tỷ giá */
+let RATE = {...RATE_DU_PHONG}, rateState = 'fallback', rateTime = '', rateSrc = '';
+async function loadRates() {
+  const stamp = t => new Date(t).toLocaleString('vi-VN', {hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'});
+  try {
+    const c = JSON.parse(localStorage.getItem('mo-rate-vcb') || 'null');
+    if (c && Date.now() - c.t < 2 * 3600e3) { RATE = {...RATE_DU_PHONG, ...c.r}; if (!c.r.PLN && c.r.EUR) RATE.PLN = c.r.EUR / PLN_MOI_EUR; rateState = 'live'; rateSrc = 'Vietcombank'; rateTime = stamp(c.u || c.t); return; }
+  } catch {}
+  /* 1) tỷ giá BÁN của Vietcombank */
+  try {
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 6000);
+    const day = n => new Date(Date.now() + 7 * 3600e3 - n * 864e5).toISOString().slice(0, 10);
+    let j = {};
+    for (const n of [0, 1, 2, 3]) { const r = await fetch('https://www.vietcombank.com.vn/api/exchangerates?date=' + day(n), {signal: ctl.signal, cache: 'no-store'}); j = await r.json(); if ((j.Data || []).length) break; }
+    clearTimeout(t); const out = {};
+    for (const x of j.Data || []) { const v = parseFloat(String(x.sell).replace(/,/g, '')); if (v > 0 && x.currencyCode in RATE_DU_PHONG) out[x.currencyCode] = v; }
+    if (!out.EUR && !out.USD) throw 0;
+    if (!out.PLN && out.EUR) out.PLN = out.EUR / PLN_MOI_EUR;
+    RATE = {...RATE_DU_PHONG, ...out}; rateState = 'live'; rateSrc = 'Vietcombank'; rateTime = stamp(j.UpdatedDate || Date.now());
+    try { localStorage.setItem('mo-rate-vcb', JSON.stringify({t: Date.now(), u: j.UpdatedDate, r: RATE})); } catch {}
+    return;
+  } catch {}
+  /* 2) dự phòng: tỷ giá thị trường */
+  try {
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 5000);
+    const r = await fetch('https://open.er-api.com/v6/latest/USD', {signal: ctl.signal, cache: 'no-store'}); clearTimeout(t);
+    const j = await r.json(); if (j.result !== 'success' || !j.rates?.VND) throw 0;
+    const out = {}; for (const k of Object.keys(RATE_DU_PHONG)) if (j.rates[k]) out[k] = j.rates.VND / j.rates[k];
+    RATE = {...RATE_DU_PHONG, ...out}; rateState = 'live'; rateSrc = 'thị trường'; rateTime = stamp(Date.now());
+  } catch { rateState = 'fallback'; }
+}
+const roundTo = (n, s) => s > 1 ? Math.round(n / s) * s : Math.round(n);
+const CONG = { USD: 0, EUR: 0, GBP: 0, CNY: 0, KRW: 0, JPY: 0, AUD: 0, PLN: 0 };   /* cộng thêm vào tỷ giá (đ / 1 đơn vị ngoại tệ) */
+const vnd = (p, usd) => roundTo(usd * ((RATE[p.tien] || 0) + (CONG[p.tien] || 0)) * (1 + SALE.phi / 100), SALE.lamTron);
+const price = p => vnd(p, +p.gia_goc);
+const oldPrice = p => p.gia_cu ? vnd(p, +p.gia_cu) : 0;
+const off = p => oldPrice(p) > price(p) ? Math.round((1 - price(p) / oldPrice(p)) * 100) : 0;
+const gocTxt = p => `${(+p.gia_goc).toLocaleString('en-US', {maximumFractionDigits: 2})} ${p.tien}`;
+
+function paintRate() {
+  if (!$('#rate')) return;
+  const cur = ['USD', 'EUR', 'AUD', 'PLN', 'KRW', 'JPY', 'CNY'].filter(k => RATE[k]);
+  $('#rate').innerHTML = `<span class="tg ${rateState === 'live' ? 'live' : 'warn'}">${rateState === 'live' ? '● Tỷ giá bán ' + (rateSrc || '') + (rateTime ? ' · ' + rateTime : '') : 'Tỷ giá tạm tính'}</span>` +
+    cur.map(k => `<span><b>1 ${k}</b> = ${Math.round(RATE[k]).toLocaleString('vi-VN')}đ</span>`).join('') +
+    `<span class="tg">+${SALE.phi}% phí dịch vụ</span>`;
+}
+
+/* dữ liệu */
+let DATA = [];
+function parseCSV(t) {
+  const rows = []; let row = [], cur = '', q = false;
+  for (let i = 0; i < t.length; i++) { const c = t[i];
+    if (q) { if (c === '"') { if (t[i+1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; }
+    else if (c === '"') q = true; else if (c === ',') { row.push(cur); cur = ''; }
+    else if (c === '\n') { row.push(cur); rows.push(row); row = []; cur = ''; } else if (c !== '\r') cur += c; }
+  if (cur || row.length) { row.push(cur); rows.push(row); }
+  const h = rows.shift().map(x => x.trim().toLowerCase());
+  return rows.filter(r => r.some(x => x.trim())).map(r => Object.fromEntries(h.map((k, i) => [k, (r[i] || '').trim()])));
+}
+async function loadData() {
+  const conHan = p => { const h = HAN_HANG[p.nguon] || HAN_HANG[p.hang]; return !(h && Date.now() > new Date(h).getTime()); };
+  if (SHEET_CSV) { try { const r = await fetch(SHEET_CSV, {cache: 'no-store'}); DATA = parseCSV(await r.text()).filter(conHan); if (DATA.length) return; } catch {} }
+  DATA = MAU.filter(conHan);
+}
+const sizesOf = p => list(p.size), hetOf = p => list(p.het_size), mauOf = p => list(p.mau);
+const szOut = (p, z, m) => hetOf(p).includes(z) || (m && hetOf(p).includes(z + '@' + m));   /* het_size: "XL" = hết mọi màu, "XL@Đen" = chỉ hết màu Đen */
+const soldOut = p => p.trang_thai === 'het' || (sizesOf(p).length && sizesOf(p).every(s => hetOf(p).includes(s)));
+const closed = () => Date.now() > new Date(SALE.han).getTime();
+
+/* chọn size, màu trên thẻ */
+const sel = {};
+const picks = ma => sel[ma] || (sel[ma] = {size: '', mau: ''});
+
+/* hiển thị */
+let focusMa = '', cat = 'all', brand = 'all', kw = '', sortBy = 'def', LIMIT = 60;
+const cats = () => ['all', ...new Set(DATA.filter(p => brand === 'all' || p.hang === brand).map(p => p.loai).filter(Boolean))];
+function card(p) {
+  const s = sizesOf(p), m = mauOf(p), het = soldOut(p), d = off(p), pk = picks(p.ma), em = pk.mau || m[0] || '';
+  return `<article class="card${het ? ' soldout' : ''}" data-ma="${esc(p.ma)}">
+    <div class="ph">${pic(p)}${d ? `<span class="badge">-${d}%</span>` : ''}<span class="src" data-brand="${esc(p.hang || '')}" style="cursor:pointer">${esc(p.hang || '')}</span></div>
+    <div class="cb"><span class="brand">${esc(p.hang || p.nguon || '')}</span><h3>${esc(p.ten)}</h3>
+    <div class="price"><b>${fmt(price(p))}</b><span class="kg">+kg</span>${oldPrice(p) ? `<s>${fmt(oldPrice(p))}</s>` : ''}</div>
+    <span class="orig">Giá gốc ${gocTxt(p)}${p.link ? ` · <a class="lk" href="${esc(p.link)}" target="_blank" rel="noopener">Xem trên web hãng ↗</a>` : ''}</span>
+    ${s.length ? `<div><span class="lbl">Size</span><div class="opts" data-k="size">${s.map(z => `<button class="sz" type="button" data-v="${esc(z)}" ${szOut(p, z, em) || het ? 'disabled' : ''} aria-pressed="${pk.size === z}" aria-label="Size ${esc(z)}${szOut(p, z, em) ? ' đã hết' : ''}">${esc(z)}</button>`).join('')}</div></div>` : ''}
+    ${m.length ? `<div><span class="lbl">Màu</span><div class="opts" data-k="mau">${m.map(z => `<button class="mc" type="button" data-v="${esc(z)}" ${het ? 'disabled' : ''} aria-pressed="${pk.mau === z}">${esc(z)}</button>`).join('')}</div></div>` : ''}
+    <button class="btn btn-sale add" type="button" data-add="${esc(p.ma)}" ${het ? 'disabled' : ''}>${het ? 'Hết hàng' : '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Thêm vào đơn'}</button></div></article>`;
+}
+function render() {
+  let ps = DATA.filter(p => (brand === 'all' || p.hang === brand) && (cat === 'all' || p.loai === cat) && (!kw || (p.ten + ' ' + p.hang + ' ' + p.loai).toLowerCase().includes(kw)));
+  if (sortBy === 'asc') ps.sort((a, b) => price(a) - price(b));
+  if (sortBy === 'desc') ps.sort((a, b) => price(b) - price(a));
+  if (sortBy === 'off') ps.sort((a, b) => off(b) - off(a));
+  if (focusMa) { const i = ps.findIndex(p => p.ma === focusMa); if (i > 0) ps.unshift(ps.splice(i, 1)[0]); }
+  $('#grid').innerHTML = (ps.slice(0, LIMIT).map(card).join('') || '<p class="empty" style="grid-column:1/-1">Không tìm thấy sản phẩm phù hợp.</p>') + (ps.length > LIMIT ? `<div class="more"><button class="btn btn-line" type="button" data-more>Xem thêm · còn ${ps.length - LIMIT} sản phẩm</button></div>` : '');
+  $('#count').textContent = `${ps.length} sản phẩm` + (brand !== 'all' ? ` · ${brand}` : '');
+  $('#dealGrid').innerHTML = [...DATA].filter(p => !soldOut(p) && off(p)).sort((a, b) => off(b) - off(a)).slice(0, 4).map(card).join('');
+}
+const CATART = {'Áo khoác':'coat','Đầm váy':'dress','Áo':'tee','Quần':'jeans','Giày dép':'sneaker','Phụ kiện':'bag'};
+function paintCats() {
+  const bs = ['all', ...new Set(DATA.map(p => p.hang).filter(Boolean))];
+  $('#brands').innerHTML = bs.map(b => `<button class="fb" type="button" data-brand="${esc(b)}" aria-pressed="${b === brand}">${b === 'all' ? 'Tất cả hãng' : esc(b)}<small>${b === 'all' ? DATA.length : DATA.filter(p => p.hang === b).length}</small></button>`).join('');
+  const cs = cats();
+  $('#cats').innerHTML = cs.map(c => `<button class="fb" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}">${c === 'all' ? 'Tất cả' : esc(c)}</button>`).join('');
+  $('#catIcons').innerHTML = cs.filter(c => c !== 'all').map(c => { const pool = DATA.filter(x => x.loai === c && x.anh && (brand === 'all' || x.hang === brand)); const p = pool[Math.min(2, pool.length - 1)] || {}; return `<button class="ic" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}"><i>${p.anh ? `<img src="${esc(p.anh)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</i><span class="lb"><b>${esc(c)}</b><small>${pool.length} mẫu · Xem ngay</small></span></button>`; }).join('');
+}
+
+/* đơn hàng */
+const order = new Map();                 // key -> {ma,size,mau,q}
+const keyOf = (ma, size, mau) => [ma, size, mau].join('|');
+const byMa = ma => DATA.find(p => p.ma === ma);
+let mode = 'Giao tận nơi';
+try { const s = JSON.parse(localStorage.getItem('mo-order') || '[]'); s.forEach(o => byMa(o.ma) && order.set(keyOf(o.ma, o.size, o.mau), o)); $('#ph').value = localStorage.getItem('mo-ph') || ''; } catch {}
+const save = () => { try { localStorage.setItem('mo-order', JSON.stringify([...order.values()])); } catch {} };
+const label = o => { const p = byMa(o.ma); return `${p.ten} (${p.hang})${o.size ? ' – size ' + o.size : ''}${o.mau ? ' – ' + o.mau : ''}`; };
+const lineTotal = o => price(byMa(o.ma)) * o.q;
+const sub = () => [...order.values()].reduce((a, o) => a + lineTotal(o), 0);
+const cnt = () => [...order.values()].reduce((a, o) => a + o.q, 0);
+const cocAmt = () => roundTo(sub() * SALE.coc / 100, SALE.lamTron);
+const obar = $('#obar');
+function paintOrder() {
+  const c = cnt(); obar.classList.toggle('off', !c);
+  $('#oc').textContent = c; $('#ot').textContent = fmt(sub()); $('#on').textContent = [...order.values()].map(o => byMa(o.ma).ten).join(', ');
+  $('#oc2').textContent = c; $('#cN').textContent = c; $('#sideCnt').textContent = c; $('#cSub').textContent = fmt(sub()); $('#cCoc').textContent = fmt(cocAmt()); $('#cCocP').textContent = SALE.coc;
+  $('#cartList').innerHTML = c ? [...order].map(([k, o]) => { const p = byMa(o.ma); return `<div class="oi"><span class="th">${pic(p)}</span><span><b>${esc(p.ten)}</b><span>${esc([o.size && 'Size ' + o.size, o.mau, fmt(price(p))].filter(Boolean).join(' · '))}</span><span class="qty"><button type="button" data-dec="${esc(k)}" aria-label="Bớt">−</button><output>${o.q}</output><button type="button" data-inc="${esc(k)}" aria-label="Thêm">+</button><button class="del" type="button" data-del="${esc(k)}" aria-label="Xoá">🗑</button></span></span></div>`; }).join('') : '<p class="empty">Chưa có sản phẩm nào.</p>';
+  $('#tSub').textContent = fmt(sub()); $('#tCoc').textContent = fmt(cocAmt()); $('#tCocP').textContent = SALE.coc;
+  $('#ol').innerHTML = c ? [...order].map(([k, o]) => { const p = byMa(o.ma); return `<div class="oi"><span class="th">${pic(p)}</span><span><b>${esc(p.ten)}</b><span>${esc([o.size && 'Size ' + o.size, o.mau, fmt(price(p))].filter(Boolean).join(' · '))}</span></span><span class="qty"><button type="button" data-dec="${esc(k)}" aria-label="Bớt">−</button><output>${o.q}</output><button type="button" data-inc="${esc(k)}" aria-label="Thêm">+</button></span></div>`; }).join('') : '<p class="empty">Chưa có sản phẩm nào. Chọn size rồi bấm “Thêm vào đơn”.</p>';
+}
+const toast = $('#toast'); let tt;
+const say = m => { toast.textContent = m; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 2600); };
+let last = null;
+const open = d => { last = document.activeElement; d.hidden = false; d.querySelector('[data-close]')?.focus(); };
+const close = d => { d.hidden = true; last?.focus?.(); };
+
+document.addEventListener('click', e => {
+  const z = e.target.closest('.sz,.mc');
+  if (z && !z.disabled) { const cd = z.closest('.card'), k = z.parentElement.dataset.k, pk = picks(cd.dataset.ma); pk[k] = pk[k] === z.dataset.v ? '' : z.dataset.v;
+    if (k === 'mau') { const p0 = byMa(cd.dataset.ma); if (pk.size && szOut(p0, pk.size, pk.mau || mauOf(p0)[0])) pk.size = ''; render(); return; }
+     $$(`.card[data-ma="${cd.dataset.ma}"] [data-k="${k}"] button`).forEach(b => b.setAttribute('aria-pressed', b.dataset.v === pk[k])); return; }
+  const a = e.target.closest('[data-add]');
+  if (a && !a.disabled) {
+    if (closed()) { say('Đợt sale đã đóng'); return; }
+    const p = byMa(a.dataset.add), pk = picks(p.ma);
+    if (sizesOf(p).length && !pk.size) { say('Chọn size trước nhé'); a.closest('.card').querySelector('[data-k="size"]')?.animate?.([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0)'}], {duration: 260}); return; }
+    const mau = pk.mau || mauOf(p)[0] || '', k = keyOf(p.ma, pk.size, mau), o = order.get(k) || {ma: p.ma, size: pk.size, mau, q: 0};
+    o.q++; order.set(k, o); save(); paintOrder(); [obar, $('.cartbtn')].forEach(x => { x.classList.remove('bump'); void x.offsetWidth; x.classList.add('bump'); }); say('Đã thêm ' + p.ten + (pk.size ? ' – size ' + pk.size : '')); return;
+  }
+  const i = e.target.closest('[data-inc]'); if (i) { order.get(i.dataset.inc).q++; save(); paintOrder(); return; }
+  const dl = e.target.closest('[data-del]'); if (dl) { order.delete(dl.dataset.del); save(); paintOrder(); return; }
+  const d = e.target.closest('[data-dec]'); if (d) { const o = order.get(d.dataset.dec); o.q--; if (o.q <= 0) order.delete(d.dataset.dec); save(); paintOrder(); return; }
+  if (e.target.closest('[data-more]')) { LIMIT += 60; render(); return; }
+  const br = e.target.closest('[data-brand]'); if (br) { if (br.tagName === 'A') e.preventDefault(); brand = (brand === br.dataset.brand && brand !== 'all') ? 'all' : br.dataset.brand; LIMIT = 60; if (cat !== 'all' && !cats().includes(cat)) cat = 'all'; paintCats(); render(); $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); return; }
+  const f = e.target.closest('[data-cat]'); if (f) { LIMIT = 60; cat = (cat === f.dataset.cat && cat !== 'all') ? 'all' : f.dataset.cat; paintCats(); render(); $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); return; }
+  if (e.target.closest('[data-open]')) { if (!cnt()) { $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); say('Chọn sản phẩm trước nhé'); return; } open($('#orderDlg')); }
+});
+$$('.dlg').forEach(dl => dl.addEventListener('click', e => { if (e.target === dl || e.target.closest('[data-close]')) close(dl); }));
+addEventListener('keydown', e => { if (e.key === 'Escape') $$('.dlg').forEach(dl => dl.hidden || close(dl)); });
+$('#q').addEventListener('input', e => { LIMIT = 60; kw = e.target.value.trim().toLowerCase(); render(); });
+$('#sort').addEventListener('change', e => { LIMIT = 60; sortBy = e.target.value; render(); });
+$('#mode').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; mode = b.dataset.v; $$('#mode button').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#whLbl').textContent = mode === 'Nhận tại shop' ? 'Ngày giờ ghé nhận' : 'Địa chỉ nhận hàng'; });
+
+/* gửi đơn */
+const MOBILE = /android|iphone|ipad|ipod|zalo|fban|fbav/i.test(navigator.userAgent);
+function compose(kind) {
+  const lines = [...order.values()].map(o => `• ${o.q} × ${label(o)} – ${fmt(lineTotal(o))}`);
+  const wh = $('#wh').value.trim(), nt = $('#nt').value.trim(), ph = $('#ph').value.trim();
+  if (kind === 'ask') return [`Chào ${SHOP.ten}, mình muốn nhờ shop tư vấn các sản phẩm sau:`, ...lines, `Tạm tính: ${fmt(sub())} (chưa gồm cước +kg)`, nt ? `Mình cần tư vấn: ${nt}` : 'Nhờ shop tư vấn size, giá và thời gian hàng về giúp mình.', ph ? `SĐT: ${ph}` : ''].filter(Boolean).join('\n');
+  return [`Chào ${SHOP.ten}, mình đặt hàng ${SALE.ten}:`, ...lines, `Tạm tính: ${fmt(sub())}`, `Cọc ${SALE.coc}%: ${fmt(cocAmt())}`, `${mode}${wh ? ': ' + wh : ''}`, `SĐT: ${ph}`, nt ? `Ghi chú: ${nt}` : '', `Giá chưa gồm cước +kg (hàng về báo kg thực tế)`].filter(Boolean).join('\n');
+}
+function copySync(t) { try { const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, t.length); const ok = document.execCommand('copy'); ta.remove(); return ok; } catch { return false; } }
+async function copyText(t) { if (copySync(t)) return true; try { await navigator.clipboard.writeText(t); return true; } catch { return false; } }
+const phOk = () => /^(0|\+?84)\d{9}$/.test($('#ph').value.replace(/[\s.\-]/g, ''));
+$('#ph').addEventListener('input', () => { try { localStorage.setItem('mo-ph', $('#ph').value); } catch {} if (phOk()) { $('#ph').classList.remove('bad'); $('#phErr').hidden = true; } });
+function sendFlow(kind) {
+  if (!cnt()) { say('Chọn sản phẩm trước nhé'); return; }
+  if (kind === 'order' && !phOk()) { $('#ph').classList.add('bad'); $('#phErr').hidden = false; $('#ph').focus(); return; }
+  const t = compose(kind); copySync(t); $('#msgTxt').textContent = t;
+  $('#sTitle').textContent = kind === 'ask' ? 'Gửi shop tư vấn' : 'Gửi đơn cho shop chốt';
+  $('#goZl').innerHTML = kind === 'ask' ? '<b>2</b>&nbsp;Mở Zalo để được tư vấn' : '<b>2</b>&nbsp;Mở Zalo để lên đơn';
+  const gz = $('#goZl'); gz.href = SHOP.zalo; MOBILE ? gz.removeAttribute('target') : gz.target = '_blank';
+  const gm = $('#goMs'); gm.textContent = kind === 'ask' ? 'Hoặc tư vấn qua Messenger' : 'Hoặc lên đơn qua Messenger'; gm.hidden = !SHOP.messenger; if (SHOP.messenger) { gm.href = SHOP.messenger + '?text=' + encodeURIComponent(t); MOBILE ? gm.removeAttribute('target') : gm.target = '_blank'; }
+  $('#demoNote').hidden = !SHOP.demo;
+  close($('#orderDlg')); open($('#sendDlg'));
+}
+$('#next').onclick = () => sendFlow('order');
+$('#ask').onclick = () => sendFlow('ask');
+$('#goZl').addEventListener('click', () => copySync($('#msgTxt').textContent));
+$('#copyZ').onclick = async () => say(await copyText($('#msgTxt').textContent) ? 'Đã chép, giờ bấm Mở Zalo của shop' : 'Nhấn giữ vào khung đơn để chép');
+
+/* đếm ngược */
+function tick() {
+  const ms = new Date(SALE.han).getTime() - Date.now(), el = $('#cd');
+  document.body.classList.toggle('closed', ms <= 0);
+  const fs = $$('#fs span');
+  if (ms <= 0) { el.textContent = 'đã đóng'; fs.forEach(s => s.firstChild.textContent = '00'); return; }
+  const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3);
+  el.textContent = (d ? d + ' ngày ' : '') + h + ' giờ ' + m + ' phút';
+  const p2 = n => String(n).padStart(2, '0'), H = d * 24 + h;
+  [p2(H), p2(m), p2(s)].forEach((v, i) => fs[i].firstChild.textContent = v);
+}
+$('#nCoc').textContent = SALE.coc;
+$('#promoS').textContent = SALE.ten; $('#coc2').textContent = SALE.coc;
+$('#eb').textContent = SALE.ten + ' · order theo đợt';
+
+(async () => {
+  await Promise.all([loadData(), loadRates()]);
+  /* link từ fanpage: #sp-MA (một sản phẩm), #hang-COS / #hang-Massimo-Dutti, #loai-Ao-khoac */
+  const plain = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').replace(/\s+/g, '-');
+  const hs = decodeURIComponent(location.hash.slice(1));
+  if (hs.startsWith('sp-') && byMa(hs.slice(3))) focusMa = hs.slice(3);
+  if (hs.startsWith('hang-')) { const b = [...new Set(DATA.map(p => p.hang))].find(x => plain(x) === hs.slice(5)); if (b) brand = b; }
+  if (hs.startsWith('loai-')) { const c = [...new Set(DATA.map(p => p.loai))].find(x => plain(x) === hs.slice(5)); if (c) cat = c; }
+  paintRate(); paintCats(); render(); paintOrder(); tick(); setInterval(tick, 1000);
+  if (hs.startsWith('sp-') || hs.startsWith('hang-') || hs.startsWith('loai-')) setTimeout(() => { const el = focusMa ? document.querySelector(`#grid .card[data-ma="${focusMa}"]`) : $('#san-pham'); if (el) { el.scrollIntoView({behavior: 'smooth', block: 'center'}); if (focusMa) el.animate([{outline: '2px solid #111', outlineOffset: '6px'}, {outline: '2px solid transparent', outlineOffset: '6px'}], {duration: 2400, iterations: 2}); } }, 400);
+  $('#maxOff').textContent = Math.max(0, ...DATA.map(off)) + '%'; $('#promoOff').textContent = Math.max(0, ...DATA.map(off));
+  const withImg = DATA.filter(p => p.anh && !soldOut(p)).sort((a, b) => off(b) - off(a));
+  const pickL = l => withImg.find(p => p.loai === l);
+  const heroPs = [pickL('Áo khoác') || withImg[0], pickL('Đầm váy') || withImg[1], pickL('Áo') || withImg[2]].filter(Boolean);
+  const im = p => `<img src="${esc(p.anh)}" alt="" referrerpolicy="no-referrer">`;
+  $('#heroArt').innerHTML = heroPs.map((p, i) => `<div class="c hc${i + 1}">${im(p)}</div>`).join('');
+  const ed = withImg.filter(p => !heroPs.includes(p) && /len|cashmere|linen/i.test(p.ten)).slice(0, 2);
+  if ($('#editPics')) $('#editPics').innerHTML = ed.map(p => `<i>${im(p)}</i>`).join('');
+  if ($('#nTotal')) $('#nTotal').textContent = DATA.length;
+  if ($('#sheetRows')) $('#sheetRows').innerHTML = DATA.slice(0, 4).map(p => `<tr>${['ma','link','ten','hang','tien','gia_goc','gia_cu','size','het_size','mau'].map(k => `<td>${esc(p[k])}</td>`).join('')}<td>(link ảnh)</td><td>${esc(p.trang_thai)}</td></tr>`).join('');
+})();
+})();
+</script>
+<script>
+(() => {
+  const hd = document.querySelector('.hd'); const onS = () => hd.classList.toggle('scrolled', scrollY > 8); addEventListener('scroll', onS, {passive: true}); onS();
+  const els = document.querySelectorAll('[data-reveal]');
+  if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px', threshold: .08});
+  els.forEach(e => io.observe(e));
+})();
+</script>
+</body>
+</html>
