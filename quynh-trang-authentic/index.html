@@ -574,7 +574,7 @@ function card(p) {
     <div class="ph">${pic(p)}${d ? `<span class="badge">-${d}%</span>` : ''}<span class="src" data-brand="${esc(p.hang || '')}" style="cursor:pointer">${esc(p.hang || '')}</span></div>
     <div class="cb"><span class="brand">${esc(p.hang || p.nguon || '')}</span><h3>${esc(p.ten)}</h3>
     <div class="price"><b>${fmt(price(p))}</b><span class="kg">+kg</span>${oldPrice(p) ? `<s>${fmt(oldPrice(p))}</s>` : ''}</div>
-    <span class="orig">Giá gốc ${gocTxt(p)}${p.link ? ` · <a class="lk" href="${esc(p.link)}" target="_blank" rel="noopener">Xem trên web hãng ↗</a>` : ''}</span>
+    ${p.link ? `<span class="orig"><a class="lk" href="${esc(p.link)}" target="_blank" rel="noopener">Xem trên web hãng ↗</a></span>` : ''}
     ${s.length ? `<div><span class="lbl">Size</span><div class="opts" data-k="size">${s.map(z => `<button class="sz" type="button" data-v="${esc(z)}" ${szOut(p, z, em) || het ? 'disabled' : ''} aria-pressed="${pk.size === z}" aria-label="Size ${esc(z)}${szOut(p, z, em) ? ' đã hết' : ''}">${esc(z)}</button>`).join('')}</div></div>` : ''}
     ${m.length ? `<div><span class="lbl">Màu</span><div class="opts" data-k="mau">${m.map(z => `<button class="mc" type="button" data-v="${esc(z)}" ${het ? 'disabled' : ''} aria-pressed="${pk.mau === z}">${esc(z)}</button>`).join('')}</div></div>` : ''}
     <button class="btn btn-sale add" type="button" data-add="${esc(p.ma)}" ${het ? 'disabled' : ''}>${het ? 'Hết hàng' : '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Thêm vào đơn'}</button></div></article>`;
