@@ -137,6 +137,7 @@ button{cursor:pointer;background:none;border:0}
 .fb:hover{border-color:var(--ink)}
 .fb[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
 .fb small{margin-left:6px;opacity:.55;font-size:11px}
+.gts .fb{font-weight:700;letter-spacing:.08em;font-size:12.5px}
 .brands .fb{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:11.5px}
 .tb-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px}
 .count{font-size:12.5px;color:var(--muted);letter-spacing:.04em}
@@ -296,13 +297,15 @@ select#sort{appearance:none;-webkit-appearance:none;background:transparent url("
 
 </head>
 <body>
-<div class="ann" aria-hidden="true"><div class="track"><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Úc · COS Ba Lan · Massimo Dutti Tây Ban Nha</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Úc · COS Ba Lan · Massimo Dutti Tây Ban Nha</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span></div></div>
+<div class="ann" aria-hidden="true"><div class="track"><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Nhật · COS Úc · COS Ba Lan · Massimo Dutti Tây Ban Nha</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Nhật · COS Úc · COS Ba Lan · Massimo Dutti Tây Ban Nha</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span></div></div>
 
 <header class="hd" id="top">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Quynh Trang Authentic"><b>Quynh Trang</b><small>Authentic</small></a>
     <nav class="nav" aria-label="Menu">
       <a href="#san-pham">Sản phẩm</a>
+      <a href="#san-pham" data-gt="nu">Nữ</a>
+      <a href="#san-pham" data-gt="nam">Nam</a>
       <a href="#san-pham" data-brand="Massimo Dutti">Massimo Dutti</a>
       <a href="#san-pham" data-brand="COS">COS</a>
       <a href="#deals">Giảm sâu</a>
@@ -358,8 +361,9 @@ select#sort{appearance:none;-webkit-appearance:none;background:transparent url("
 
 <section id="san-pham" class="sec">
   <div class="wrap">
-    <div class="sec-h center" data-reveal><h2>Tất cả sản phẩm</h2><p>Chọn hãng, loại hàng và size ngay trên từng sản phẩm</p></div>
+    <div class="sec-h center" data-reveal><h2>Tất cả sản phẩm</h2><p>Chọn đồ nữ hoặc đồ nam, hãng, danh mục và size ngay trên từng sản phẩm</p></div>
     <div class="toolbar">
+      <div class="chips gts" id="gts" role="group" aria-label="Đồ nữ hay đồ nam"></div>
       <div class="chips brands" id="brands" role="group" aria-label="Lọc theo hãng"></div>
       <div class="chips" id="cats" role="group" aria-label="Lọc theo loại"></div>
       <div class="tb-row"><p class="count" id="count"></p><select id="sort" aria-label="Sắp xếp"><option value="def">Nổi bật</option><option value="asc">Giá tăng dần</option><option value="desc">Giá giảm dần</option><option value="off">Giảm sâu nhất</option></select></div>
@@ -397,6 +401,7 @@ select#sort{appearance:none;-webkit-appearance:none;background:transparent url("
 
 <footer class="foot">
   <div class="wrap">
+    <div id="rate"></div>
     <p><b>Quynh Trang Authentic</b> · Giá hiển thị chưa gồm cước +kg, shop xác nhận lại khi chốt. Trang giới thiệu sản phẩm và nhận đặt hàng qua tin nhắn, không thanh toán trực tuyến trên web. · <a href="https://m.me/authenticquynhtrang" target="_blank" rel="noopener">Messenger</a> · <a href="https://web.facebook.com/authenticquynhtrang/" target="_blank" rel="noopener">Facebook</a> · Thiết kế bởi <a href="https://tichxanh.github.io/" target="_blank" rel="noopener">Tích Xanh</a></p>
   </div>
 </footer>
@@ -447,28 +452,28 @@ select#sort{appearance:none;-webkit-appearance:none;background:transparent url("
 (() => {
 /* ================= CẤU HÌNH (shop sửa ở đây) ================= */
 const SHOP  = { ten: 'Quynh Trang Authentic', zalo: 'https://zalo.me/0915506709', messenger: 'https://m.me/authenticquynhtrang', demo: false };
-const SALE  = { ten: 'Sale COS Úc, COS Ba Lan & Massimo Dutti', han: '2026-12-25T23:59:00+07:00', cong: 100000, coc: 50, lamTron: 1000 };
+const SALE  = { ten: 'Sale COS Nhật, COS Úc, COS Ba Lan & Massimo Dutti', han: '2027-01-24T23:59:00+07:00', phi: 0, cong: 100000, coc: 50, lamTron: 1000 };
 const RATE_DU_PHONG = { USD: 26030, KRW: 20.12, JPY: 166.7, CNY: 3945, EUR: 28956, GBP: 34335, AUD: 17127, PLN: 6473 };   /* tỷ giá bán VCB 30/11/2026 (AUD 20/12/2026; PLN 21/12/2026 quy đổi qua EUR vì VCB không niêm yết PLN), dùng khi không lấy được tỷ giá */
 const PLN_MOI_EUR = 4.4254;   /* 1 EUR = 4,4254 PLN (giá giữa thị trường, Wise 21/12/2026). VCB không có PLN nên tỷ giá bán PLN = tỷ giá bán EUR của VCB ÷ số này */
 const SHEET_CSV = 'products.csv';
-const HAN_HANG = { 'cos.com (Nhật Bản)': '2026-11-30T21:59:00+07:00', 'cos.com (Ba Lan)': '2027-01-25T05:59:00+07:00' };   /* hạn riêng từng hãng: quá hạn thì sản phẩm hãng đó tự ẩn khỏi web */   /* link Google Sheet đã "Xuất bản lên web" dạng CSV. Để trống = dùng dữ liệu mẫu bên dưới */
+const HAN_HANG = { 'cos.com (Ba Lan)': '2027-01-25T05:59:00+07:00' };   /* hạn riêng từng hãng: quá hạn thì sản phẩm hãng đó tự ẩn khỏi web */   /* link Google Sheet đã "Xuất bản lên web" dạng CSV. Để trống = dùng dữ liệu mẫu bên dưới */
 /* Dữ liệu mẫu, cột giống hệt Google Sheet. hinh/mauve chỉ dùng để vẽ hình minh hoạ khi chưa có ảnh thật */
 const MAU = [
- {ma:'M02',link:'https://www.massimodutti.com/es/100-wool-striped-knit-polo-l05616595?pelement=62769715&colorId=809&style=0',ten:'Polo len 100% kẻ sọc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'S,M,L,XL',het_size:'',mau:'Xám',anh:'https://static.massimodutti.net/assets/public/d722/2eed/3c3543108676/1d8e305f4d9b/05616595809-o1/05616595809-o1.jpg?ts=1786442635900&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#8c9096'},
- {ma:'M03',link:'https://www.massimodutti.com/es/turtleneck-knit-sweater-l05710585?pelement=62198777&colorId=720&style=0',ten:'Áo len cổ lọ',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:29.95,gia_cu:39.95,size:'XS,S,M,L',het_size:'S',mau:'Be,Xanh dương,Cam',anh:'https://static.massimodutti.net/assets/public/8837/3d5f/60f84177b989/acb370f6d6ee/05710585720-o1/05710585720-o1.jpg?ts=1781793752112&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#d8c3a5'},
- {ma:'M04',link:'https://www.massimodutti.com/es/ribbed-striped-short-sleeve-tshirt-l06237513?pelement=64340053&colorId=800&style=0',ten:'Áo thun tay ngắn kẻ sọc gân',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'XL@Đen',mau:'Đen,Xanh dương',anh:'https://static.massimodutti.net/assets/public/2c9d/9314/6ea54c22b8d6/1dc95241d0a8/06237513800-o1/06237513800-o1.jpg?ts=1785252907243&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#2b2f3a'},
- {ma:'M05',link:'https://www.massimodutti.com/es/buckle-detail-midi-skirt-l05272510?pelement=65162380&colorId=830&style=0',ten:'Chân váy midi khoá cài',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Đầm váy',tien:'EUR',gia_goc:49.95,gia_cu:89.95,size:'34,36,38,40,42,44',het_size:'',mau:'Nâu xám',anh:'https://static.massimodutti.net/assets/public/c75a/ec4e/7d3749948e00/018e431f9ba3/05272510830-o1/05272510830-o1.jpg?ts=1787752860684&f=auto&w=800',trang_thai:'con',hinh:'dress',mauve:'#8a7565'},
- {ma:'M06',link:'https://www.massimodutti.com/es/100-cotton-buttonplacket-tshirt-l06260508?pelement=64264685&colorId=800&style=0',ten:'Áo thun cotton 100% có nẹp cúc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'',mau:'Đen',anh:'https://static.massimodutti.net/assets/public/d09d/629f/59e24cccb02c/90eff7f9e6be/06260508800-o1/06260508800-o1.jpg?ts=1786353126485&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#26262b'},
- {ma:'M07',link:'https://www.massimodutti.com/es/short-sleeve-raglan-tshirt-l06871575?pelement=63984985&colorId=818&style=0',ten:'Áo thun raglan tay ngắn',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'',mau:'Xám chì,Nâu vizon,Đen',anh:'https://static.massimodutti.net/assets/public/34af/655b/a84e449d9034/c68f6a694d8c/06871575818-o1/06871575818-o1.jpg?ts=1786442653837&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#8d8f93'},
- {ma:'M08',link:'https://www.massimodutti.com/es/striped-woolcashmere-blend-knit-vneck-sweater-l05723593?pelement=62524766&colorId=807&style=0',ten:'Áo len cổ V kẻ sọc len cashmere',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'S,M,L',het_size:'',mau:'Xám than',anh:'https://static.massimodutti.net/assets/public/f61e/2941/483a4f878f58/2923c776c791/05723593807-o1/05723593807-o1.jpg?ts=1787560370280&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#4d5156'},
- {ma:'M09',link:'https://www.massimodutti.com/es/100-wool-funnel-neck-knit-cardigan-l05916595?pelement=62726665&colorId=555&style=0',ten:'Cardigan cổ trụ 100% len',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:49.95,gia_cu:69.95,size:'S,M,L,XL',het_size:'',mau:'Đỏ đô,Xanh rêu,Be',anh:'https://static.massimodutti.net/assets/public/6627/5134/627f49769959/d67ed3654425/05916595555-o1/05916595555-o1.jpg?ts=1783332369060&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#6e1f2b'},
- {ma:'M10',link:'https://www.massimodutti.com/es/long-sleeve-lace-detail-tshirt-l06847203?pelement=62051921&colorId=712&style=0',ten:'Áo thun tay dài phối ren',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L',het_size:'',mau:'Kem,Nâu',anh:'https://static.massimodutti.net/assets/public/51ab/7e56/9c70430385ec/5c77929987cd/06847203712-o1/06847203712-o1.jpg?ts=1779281609153&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#efe6d6'},
- {ma:'M11',link:'https://www.massimodutti.com/es/stretch-long-sleeve-top-l06291578?pelement=61729664&colorId=700&style=0',ten:'Áo top co giãn tay dài',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L',het_size:'',mau:'Nâu,Kem',anh:'https://static.massimodutti.net/assets/public/bfb0/f34c/66ad4f8ead79/8998f5761ec9/06291578700-o1/06291578700-o1.jpg?ts=1777992719789&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#7a5642'},
- {ma:'M14',link:'https://www.massimodutti.com/es/pantalon-detalle-bajo-tira-abotonada-l05041502?pelement=63257579',ten:'Quần ống rộng bo gấu cài cúc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Quần',tien:'EUR',gia_goc:59.95,gia_cu:79.95,size:'34,36,38,40,42',het_size:'',mau:'Nâu topo',anh:'https://static.massimodutti.net/assets/public/bcb1/bf44/daf3413c83ef/53ef0b268851/05041502830-o1/05041502830-o1.jpg?ts=1786022140343&f=auto&w=800',trang_thai:'con',hinh:'jeans',mauve:'#5a4632'},
- {ma:'M15',link:'https://www.massimodutti.com/es/top-tirantes-detalle-encaje-l06842609?pelement=61729656',ten:'Áo hai dây phối ren',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'XS,S,XL',mau:'Nâu',anh:'https://static.massimodutti.net/assets/public/68a7/022c/c88647a796e1/ab03f9564631/06842609722-o1/06842609722-o1.jpg?ts=1775546304927&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#5b3a2e'},
- {ma:'M16',link:'https://www.massimodutti.com/es/pantalon-kick-flare-fit-l05027727?pelement=65540135',ten:'Quần ống loe kick flare',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Quần',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'34,36,38,40,42,44',het_size:'',mau:'Nâu chocolate',anh:'https://static.massimodutti.net/assets/public/f2ce/1ed9/39ab45f1b15c/2b2c198eaf8c/05027727717-o1/05027727717-o1.jpg?ts=1790850480121&f=auto&w=800',trang_thai:'con',hinh:'jeans',mauve:'#4a3a33'},
- {ma:'M17',link:'https://www.massimodutti.com/es/pantalon-straight-fit-con-lino-l05088888?pelement=62900609',ten:'Quần ống đứng pha lanh',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Quần',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'34,36,38,40,42,44',het_size:'36@Xanh navy',mau:'Xanh navy,Trắng,Be',anh:'https://static.massimodutti.net/assets/public/6b45/a59e/74e143029a14/0dda5095b1f7/05088888401-o1/05088888401-o1.jpg?ts=1783608945349&f=auto&w=800',trang_thai:'con',hinh:'jeans',mauve:'#1f2433'},
- {ma:'M01',link:'https://www.massimodutti.com/es/wool-blend-quarterzip-knit-sweater-l05695582?pelement=61737725&colorId=753&style=0',ten:'Jersey punto cổ khoá kéo pha len',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'XS,S,M,L,XL',het_size:'XL',mau:'Nâu chocolate,Kaki đậm',anh:'https://static.massimodutti.net/assets/public/70ea/8b68/46924fb7bb89/998bfb40fb94/05695582753-o1/05695582753-o1.jpg?ts=1784559495812&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#6b4a3a'},
+ {ma:'M02',gioi_tinh:'nu',danh_muc:'Đồ len',link:'https://www.massimodutti.com/es/100-wool-striped-knit-polo-l05616595?pelement=62769715&colorId=809&style=0',ten:'Polo len 100% kẻ sọc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'S,M,L,XL',het_size:'',mau:'Xám',anh:'https://static.massimodutti.net/assets/public/d722/2eed/3c3543108676/1d8e305f4d9b/05616595809-o1/05616595809-o1.jpg?ts=1786442635900&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#8c9096'},
+ {ma:'M03',gioi_tinh:'nu',danh_muc:'Đồ len',link:'https://www.massimodutti.com/es/turtleneck-knit-sweater-l05710585?pelement=62198777&colorId=720&style=0',ten:'Áo len cổ lọ',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:29.95,gia_cu:39.95,size:'XS,S,M,L',het_size:'S',mau:'Be,Xanh dương,Cam',anh:'https://static.massimodutti.net/assets/public/8837/3d5f/60f84177b989/acb370f6d6ee/05710585720-o1/05710585720-o1.jpg?ts=1781793752112&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#d8c3a5'},
+ {ma:'M04',gioi_tinh:'nu',danh_muc:'Áo phông',link:'https://www.massimodutti.com/es/ribbed-striped-short-sleeve-tshirt-l06237513?pelement=64340053&colorId=800&style=0',ten:'Áo thun tay ngắn kẻ sọc gân',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'XL@Đen',mau:'Đen,Xanh dương',anh:'https://static.massimodutti.net/assets/public/2c9d/9314/6ea54c22b8d6/1dc95241d0a8/06237513800-o1/06237513800-o1.jpg?ts=1785252907243&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#2b2f3a'},
+ {ma:'M05',gioi_tinh:'nu',danh_muc:'Chân váy',link:'https://www.massimodutti.com/es/buckle-detail-midi-skirt-l05272510?pelement=65162380&colorId=830&style=0',ten:'Chân váy midi khoá cài',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Đầm váy',tien:'EUR',gia_goc:49.95,gia_cu:89.95,size:'34,36,38,40,42,44',het_size:'',mau:'Nâu xám',anh:'https://static.massimodutti.net/assets/public/c75a/ec4e/7d3749948e00/018e431f9ba3/05272510830-o1/05272510830-o1.jpg?ts=1787752860684&f=auto&w=800',trang_thai:'con',hinh:'dress',mauve:'#8a7565'},
+ {ma:'M06',gioi_tinh:'nu',danh_muc:'Áo phông',link:'https://www.massimodutti.com/es/100-cotton-buttonplacket-tshirt-l06260508?pelement=64264685&colorId=800&style=0',ten:'Áo thun cotton 100% có nẹp cúc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'',mau:'Đen',anh:'https://static.massimodutti.net/assets/public/d09d/629f/59e24cccb02c/90eff7f9e6be/06260508800-o1/06260508800-o1.jpg?ts=1786353126485&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#26262b'},
+ {ma:'M07',gioi_tinh:'nu',danh_muc:'Áo phông',link:'https://www.massimodutti.com/es/short-sleeve-raglan-tshirt-l06871575?pelement=63984985&colorId=818&style=0',ten:'Áo thun raglan tay ngắn',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'',mau:'Xám chì,Nâu vizon,Đen',anh:'https://static.massimodutti.net/assets/public/34af/655b/a84e449d9034/c68f6a694d8c/06871575818-o1/06871575818-o1.jpg?ts=1786442653837&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#8d8f93'},
+ {ma:'M08',gioi_tinh:'nu',danh_muc:'Đồ len',link:'https://www.massimodutti.com/es/striped-woolcashmere-blend-knit-vneck-sweater-l05723593?pelement=62524766&colorId=807&style=0',ten:'Áo len cổ V kẻ sọc len cashmere',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'S,M,L',het_size:'',mau:'Xám than',anh:'https://static.massimodutti.net/assets/public/f61e/2941/483a4f878f58/2923c776c791/05723593807-o1/05723593807-o1.jpg?ts=1787560370280&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#4d5156'},
+ {ma:'M09',gioi_tinh:'nu',danh_muc:'Đồ len',link:'https://www.massimodutti.com/es/100-wool-funnel-neck-knit-cardigan-l05916595?pelement=62726665&colorId=555&style=0',ten:'Cardigan cổ trụ 100% len',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:49.95,gia_cu:69.95,size:'S,M,L,XL',het_size:'',mau:'Đỏ đô,Xanh rêu,Be',anh:'https://static.massimodutti.net/assets/public/6627/5134/627f49769959/d67ed3654425/05916595555-o1/05916595555-o1.jpg?ts=1783332369060&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#6e1f2b'},
+ {ma:'M10',gioi_tinh:'nu',danh_muc:'Áo phông',link:'https://www.massimodutti.com/es/long-sleeve-lace-detail-tshirt-l06847203?pelement=62051921&colorId=712&style=0',ten:'Áo thun tay dài phối ren',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L',het_size:'',mau:'Kem,Nâu',anh:'https://static.massimodutti.net/assets/public/51ab/7e56/9c70430385ec/5c77929987cd/06847203712-o1/06847203712-o1.jpg?ts=1779281609153&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#efe6d6'},
+ {ma:'M11',gioi_tinh:'nu',danh_muc:'Áo',link:'https://www.massimodutti.com/es/stretch-long-sleeve-top-l06291578?pelement=61729664&colorId=700&style=0',ten:'Áo top co giãn tay dài',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L',het_size:'',mau:'Nâu,Kem',anh:'https://static.massimodutti.net/assets/public/bfb0/f34c/66ad4f8ead79/8998f5761ec9/06291578700-o1/06291578700-o1.jpg?ts=1777992719789&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#7a5642'},
+ {ma:'M14',gioi_tinh:'nu',danh_muc:'Quần dài',link:'https://www.massimodutti.com/es/pantalon-detalle-bajo-tira-abotonada-l05041502?pelement=63257579',ten:'Quần ống rộng bo gấu cài cúc',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Quần',tien:'EUR',gia_goc:59.95,gia_cu:79.95,size:'34,36,38,40,42',het_size:'',mau:'Nâu topo',anh:'https://static.massimodutti.net/assets/public/bcb1/bf44/daf3413c83ef/53ef0b268851/05041502830-o1/05041502830-o1.jpg?ts=1786022140343&f=auto&w=800',trang_thai:'con',hinh:'jeans',mauve:'#5a4632'},
+ {ma:'M15',gioi_tinh:'nu',danh_muc:'Áo',link:'https://www.massimodutti.com/es/top-tirantes-detalle-encaje-l06842609?pelement=61729656',ten:'Áo hai dây phối ren',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:19.95,gia_cu:29.95,size:'XS,S,M,L,XL',het_size:'XS,S,XL',mau:'Nâu',anh:'https://static.massimodutti.net/assets/public/68a7/022c/c88647a796e1/ab03f9564631/06842609722-o1/06842609722-o1.jpg?ts=1775546304927&f=auto&w=800',trang_thai:'con',hinh:'tee',mauve:'#5b3a2e'},
+ {ma:'M16',gioi_tinh:'nu',danh_muc:'Quần dài',link:'https://www.massimodutti.com/es/pantalon-kick-flare-fit-l05027727?pelement=65540135',ten:'Quần ống loe kick flare',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Quần',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'34,36,38,40,42,44',het_size:'',mau:'Nâu chocolate',anh:'https://static.massimodutti.net/assets/public/f2ce/1ed9/39ab45f1b15c/2b2c198eaf8c/05027727717-o1/05027727717-o1.jpg?ts=1790850480121&f=auto&w=800',trang_thai:'con',hinh:'jeans',mauve:'#4a3a33'},
+ {ma:'M17',gioi_tinh:'nu',danh_muc:'Quần dài',link:'https://www.massimodutti.com/es/pantalon-straight-fit-con-lino-l05088888?pelement=62900609',ten:'Quần ống đứng pha lanh',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Quần',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'34,36,38,40,42,44',het_size:'36@Xanh navy',mau:'Xanh navy,Trắng,Be',anh:'https://static.massimodutti.net/assets/public/6b45/a59e/74e143029a14/0dda5095b1f7/05088888401-o1/05088888401-o1.jpg?ts=1783608945349&f=auto&w=800',trang_thai:'con',hinh:'jeans',mauve:'#1f2433'},
+ {ma:'M01',gioi_tinh:'nu',danh_muc:'Đồ len',link:'https://www.massimodutti.com/es/wool-blend-quarterzip-knit-sweater-l05695582?pelement=61737725&colorId=753&style=0',ten:'Jersey punto cổ khoá kéo pha len',hang:'Massimo Dutti',nguon:'massimodutti.com (Tây Ban Nha)',loai:'Áo',tien:'EUR',gia_goc:39.95,gia_cu:59.95,size:'XS,S,M,L,XL',het_size:'XL',mau:'Nâu chocolate,Kaki đậm',anh:'https://static.massimodutti.net/assets/public/70ea/8b68/46924fb7bb89/998bfb40fb94/05695582753-o1/05695582753-o1.jpg?ts=1784559495812&f=auto&w=800',trang_thai:'con',hinh:'knit',mauve:'#6b4a3a'},
 ];
 /* ============================================================ */
 
@@ -531,13 +536,19 @@ async function loadRates() {
 }
 const roundTo = (n, s) => s > 1 ? Math.round(n / s) * s : Math.round(n);
 const CONG = { USD: 0, EUR: 0, GBP: 0, CNY: 0, KRW: 0, JPY: 0, AUD: 0, PLN: 0 };   /* cộng thêm vào tỷ giá (đ / 1 đơn vị ngoại tệ) */
-const vnd = (p, usd) => roundTo(usd * ((RATE[p.tien] || 0) + (CONG[p.tien] || 0)), SALE.lamTron) + SALE.cong;
+const vnd = (p, usd) => roundTo(usd * ((RATE[p.tien] || 0) + (CONG[p.tien] || 0)) * (1 + SALE.phi / 100) + (SALE.cong || 0), SALE.lamTron);
 const price = p => vnd(p, +p.gia_goc);
 const oldPrice = p => p.gia_cu ? vnd(p, +p.gia_cu) : 0;
 const off = p => oldPrice(p) > price(p) ? Math.round((1 - price(p) / oldPrice(p)) * 100) : 0;
 const gocTxt = p => `${(+p.gia_goc).toLocaleString('en-US', {maximumFractionDigits: 2})} ${p.tien}`;
 
-function paintRate() {}   /* không hiển thị tỷ giá, cách tính trên web */
+function paintRate() {
+  if (!$('#rate')) return;
+  const cur = ['USD', 'EUR', 'AUD', 'PLN', 'KRW', 'JPY', 'CNY'].filter(k => RATE[k]);
+  $('#rate').innerHTML = `<span class="tg ${rateState === 'live' ? 'live' : 'warn'}">${rateState === 'live' ? '● Tỷ giá bán ' + (rateSrc || '') + (rateTime ? ' · ' + rateTime : '') : 'Tỷ giá tạm tính'}</span>` +
+    cur.map(k => `<span><b>1 ${k}</b> = ${Math.round(RATE[k]).toLocaleString('vi-VN')}đ</span>`).join('') +
+    `<span class="tg">+${(SALE.cong || 0).toLocaleString('vi-VN')}đ phí dịch vụ/sản phẩm</span>`;
+}
 
 /* dữ liệu */
 let DATA = [];
@@ -566,36 +577,47 @@ const sel = {};
 const picks = ma => sel[ma] || (sel[ma] = {size: '', mau: ''});
 
 /* hiển thị */
-let focusMa = '', cat = 'all', brand = 'all', kw = '', sortBy = 'def', LIMIT = 60;
-const cats = () => ['all', ...new Set(DATA.filter(p => brand === 'all' || p.hang === brand).map(p => p.loai).filter(Boolean))];
+let focusMa = '', cat = 'all', brand = 'all', gt = 'all', kw = '', sortBy = 'def', LIMIT = 60;
+/* phân loại theo danh mục web hãng: cột danh_muc (tên tiếng Việt) và gioi_tinh (nu / nam) trong products.csv; dòng cũ không có cột này dùng loai */
+const GT = {nu: 'Đồ nữ', nam: 'Đồ nam'};
+const DM_ORDER = ['Đầm','Chân váy','Áo','Áo phông','Áo sơ mi','Áo polo','Áo nỉ','Áo hoodie','Đồ len','Blazer','Áo khoác','Âu phục','Quần dài','Quần jeans','Quần short','Đồ bơi','Đồ lót','Giày','Túi','Túi & ví','Đồ da nhỏ','Trang sức','Mũ, khăn & găng tay','Thắt lưng','Cà vạt','Phụ kiện đi biển','Phụ kiện khác'];
+const dm = p => p.danh_muc || p.loai || '';
+const okG = p => gt === 'all' || !p.gioi_tinh || p.gioi_tinh === gt;
+const inScope = p => (brand === 'all' || p.hang === brand) && okG(p);
+const dmRank = c => { const i = DM_ORDER.indexOf(c); return i < 0 ? 99 : i; };
+const cats = () => ['all', ...[...new Set(DATA.filter(inScope).map(dm).filter(Boolean))].sort((a, b) => dmRank(a) - dmRank(b) || a.localeCompare(b, 'vi'))];
 function card(p) {
   const s = sizesOf(p), m = mauOf(p), het = soldOut(p), d = off(p), pk = picks(p.ma), em = pk.mau || m[0] || '';
   return `<article class="card${het ? ' soldout' : ''}" data-ma="${esc(p.ma)}">
     <div class="ph">${pic(p)}${d ? `<span class="badge">-${d}%</span>` : ''}<span class="src" data-brand="${esc(p.hang || '')}" style="cursor:pointer">${esc(p.hang || '')}</span></div>
     <div class="cb"><span class="brand">${esc(p.hang || p.nguon || '')}</span><h3>${esc(p.ten)}</h3>
     <div class="price"><b>${fmt(price(p))}</b><span class="kg">+kg</span>${oldPrice(p) ? `<s>${fmt(oldPrice(p))}</s>` : ''}</div>
-    ${p.link ? `<span class="orig"><a class="lk" href="${esc(p.link)}" target="_blank" rel="noopener">Xem trên web hãng ↗</a></span>` : ''}
+    <span class="orig">Giá gốc ${gocTxt(p)}${p.link ? ` · <a class="lk" href="${esc(p.link)}" target="_blank" rel="noopener">Xem trên web hãng ↗</a>` : ''}</span>
     ${s.length ? `<div><span class="lbl">Size</span><div class="opts" data-k="size">${s.map(z => `<button class="sz" type="button" data-v="${esc(z)}" ${szOut(p, z, em) || het ? 'disabled' : ''} aria-pressed="${pk.size === z}" aria-label="Size ${esc(z)}${szOut(p, z, em) ? ' đã hết' : ''}">${esc(z)}</button>`).join('')}</div></div>` : ''}
     ${m.length ? `<div><span class="lbl">Màu</span><div class="opts" data-k="mau">${m.map(z => `<button class="mc" type="button" data-v="${esc(z)}" ${het ? 'disabled' : ''} aria-pressed="${pk.mau === z}">${esc(z)}</button>`).join('')}</div></div>` : ''}
     <button class="btn btn-sale add" type="button" data-add="${esc(p.ma)}" ${het ? 'disabled' : ''}>${het ? 'Hết hàng' : '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Thêm vào đơn'}</button></div></article>`;
 }
 function render() {
-  let ps = DATA.filter(p => (brand === 'all' || p.hang === brand) && (cat === 'all' || p.loai === cat) && (!kw || (p.ten + ' ' + p.hang + ' ' + p.loai).toLowerCase().includes(kw)));
+  const dmSet = new Set(DATA.map(dm)), okC = p => cat === 'all' || dm(p) === cat || (!dmSet.has(cat) && p.loai === cat);  /* link cũ #loai-Dam-vay vẫn lọc theo loai */
+  let ps = DATA.filter(p => inScope(p) && okC(p) && (!kw || (p.ten + ' ' + p.hang + ' ' + p.loai + ' ' + dm(p) + ' ' + (GT[p.gioi_tinh] || '')).toLowerCase().includes(kw)));
   if (sortBy === 'asc') ps.sort((a, b) => price(a) - price(b));
   if (sortBy === 'desc') ps.sort((a, b) => price(b) - price(a));
   if (sortBy === 'off') ps.sort((a, b) => off(b) - off(a));
   if (focusMa) { const i = ps.findIndex(p => p.ma === focusMa); if (i > 0) ps.unshift(ps.splice(i, 1)[0]); }
   $('#grid').innerHTML = (ps.slice(0, LIMIT).map(card).join('') || '<p class="empty" style="grid-column:1/-1">Không tìm thấy sản phẩm phù hợp.</p>') + (ps.length > LIMIT ? `<div class="more"><button class="btn btn-line" type="button" data-more>Xem thêm · còn ${ps.length - LIMIT} sản phẩm</button></div>` : '');
-  $('#count').textContent = `${ps.length} sản phẩm` + (brand !== 'all' ? ` · ${brand}` : '');
+  $('#count').textContent = `${ps.length} sản phẩm` + (gt !== 'all' ? ` · ${GT[gt]}` : '') + (brand !== 'all' ? ` · ${brand}` : '') + (cat !== 'all' ? ` · ${cat}` : '');
   $('#dealGrid').innerHTML = [...DATA].filter(p => !soldOut(p) && off(p)).sort((a, b) => off(b) - off(a)).slice(0, 4).map(card).join('');
 }
 const CATART = {'Áo khoác':'coat','Đầm váy':'dress','Áo':'tee','Quần':'jeans','Giày dép':'sneaker','Phụ kiện':'bag'};
 function paintCats() {
+  const byB = p => brand === 'all' || p.hang === brand;
+  $('#gts').innerHTML = ['all', 'nu', 'nam'].map(g => `<button class="fb" type="button" data-gt="${g}" aria-pressed="${g === gt}">${g === 'all' ? 'Nữ & nam' : GT[g]}<small>${DATA.filter(p => byB(p) && (g === 'all' || !p.gioi_tinh || p.gioi_tinh === g)).length}</small></button>`).join('');
   const bs = ['all', ...new Set(DATA.map(p => p.hang).filter(Boolean))];
-  $('#brands').innerHTML = bs.map(b => `<button class="fb" type="button" data-brand="${esc(b)}" aria-pressed="${b === brand}">${b === 'all' ? 'Tất cả hãng' : esc(b)}<small>${b === 'all' ? DATA.length : DATA.filter(p => p.hang === b).length}</small></button>`).join('');
+  $('#brands').innerHTML = bs.map(b => `<button class="fb" type="button" data-brand="${esc(b)}" aria-pressed="${b === brand}">${b === 'all' ? 'Tất cả hãng' : esc(b)}<small>${DATA.filter(p => okG(p) && (b === 'all' || p.hang === b)).length}</small></button>`).join('');
   const cs = cats();
-  $('#cats').innerHTML = cs.map(c => `<button class="fb" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}">${c === 'all' ? 'Tất cả' : esc(c)}</button>`).join('');
-  $('#catIcons').innerHTML = cs.filter(c => c !== 'all').map(c => { const pool = DATA.filter(x => x.loai === c && x.anh && (brand === 'all' || x.hang === brand)); const p = pool[Math.min(2, pool.length - 1)] || {}; return `<button class="ic" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}"><i>${p.anh ? `<img src="${esc(p.anh)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</i><span class="lb"><b>${esc(c)}</b><small>${pool.length} mẫu · Xem ngay</small></span></button>`; }).join('');
+  $('#cats').innerHTML = cs.map(c => `<button class="fb" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}">${c === 'all' ? 'Tất cả' : esc(c)}<small>${DATA.filter(p => inScope(p) && (c === 'all' || dm(p) === c)).length}</small></button>`).join('');
+  const top = cs.filter(c => c !== 'all').map(c => [c, DATA.filter(x => inScope(x) && dm(x) === c).length]).sort((a, b) => b[1] - a[1]).slice(0, 8).map(x => x[0]).sort((a, b) => dmRank(a) - dmRank(b));
+  $('#catIcons').innerHTML = top.map(c => { const pool = DATA.filter(x => dm(x) === c && x.anh && inScope(x)); const p = pool[Math.min(2, pool.length - 1)] || {}; return `<button class="ic" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}"><i>${p.anh ? `<img src="${esc(p.anh)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</i><span class="lb"><b>${esc(c)}</b><small>${pool.length} mẫu · Xem ngay</small></span></button>`; }).join('');
 }
 
 /* đơn hàng */
@@ -643,6 +665,7 @@ document.addEventListener('click', e => {
   const d = e.target.closest('[data-dec]'); if (d) { const o = order.get(d.dataset.dec); o.q--; if (o.q <= 0) order.delete(d.dataset.dec); save(); paintOrder(); return; }
   if (e.target.closest('[data-more]')) { LIMIT += 60; render(); return; }
   const br = e.target.closest('[data-brand]'); if (br) { if (br.tagName === 'A') e.preventDefault(); brand = (brand === br.dataset.brand && brand !== 'all') ? 'all' : br.dataset.brand; LIMIT = 60; if (cat !== 'all' && !cats().includes(cat)) cat = 'all'; paintCats(); render(); $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); return; }
+  const g = e.target.closest('[data-gt]'); if (g) { if (g.tagName === 'A') e.preventDefault(); gt = (gt === g.dataset.gt && gt !== 'all') ? 'all' : g.dataset.gt; LIMIT = 60; if (cat !== 'all' && !cats().includes(cat)) cat = 'all'; paintCats(); render(); $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); return; }
   const f = e.target.closest('[data-cat]'); if (f) { LIMIT = 60; cat = (cat === f.dataset.cat && cat !== 'all') ? 'all' : f.dataset.cat; paintCats(); render(); $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); return; }
   if (e.target.closest('[data-open]')) { if (!cnt()) { $('#san-pham').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); say('Chọn sản phẩm trước nhé'); return; } open($('#orderDlg')); }
 });
@@ -697,14 +720,16 @@ $('#eb').textContent = SALE.ten + ' · order theo đợt';
 
 (async () => {
   await Promise.all([loadData(), loadRates()]);
-  /* link từ fanpage: #sp-MA (một sản phẩm), #hang-COS / #hang-Massimo-Dutti, #loai-Ao-khoac */
+  /* link từ fanpage: #sp-MA (một sản phẩm), #hang-COS / #hang-Massimo-Dutti, #loai-Ao-khoac, #nu / #nam, #nam-Ao-so-mi (đồ nam, áo sơ mi) */
   const plain = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').replace(/\s+/g, '-');
   const hs = decodeURIComponent(location.hash.slice(1));
   if (hs.startsWith('sp-') && byMa(hs.slice(3))) focusMa = hs.slice(3);
   if (hs.startsWith('hang-')) { const b = [...new Set(DATA.map(p => p.hang))].find(x => plain(x) === hs.slice(5)); if (b) brand = b; }
-  if (hs.startsWith('loai-')) { const c = [...new Set(DATA.map(p => p.loai))].find(x => plain(x) === hs.slice(5)); if (c) cat = c; }
+  const gm = hs.match(/^(nu|nam)(?:-(.+))?$/); if (gm) gt = gm[1];
+  const lq = hs.startsWith('loai-') ? hs.slice(5) : gm && gm[2];
+  if (lq) { const c = [...new Set(DATA.filter(okG).map(dm))].find(x => plain(x) === lq) || [...new Set(DATA.map(p => p.loai))].find(x => plain(x) === lq); if (c) cat = c; }
   paintRate(); paintCats(); render(); paintOrder(); tick(); setInterval(tick, 1000);
-  if (hs.startsWith('sp-') || hs.startsWith('hang-') || hs.startsWith('loai-')) setTimeout(() => { const el = focusMa ? document.querySelector(`#grid .card[data-ma="${focusMa}"]`) : $('#san-pham'); if (el) { el.scrollIntoView({behavior: 'smooth', block: 'center'}); if (focusMa) el.animate([{outline: '2px solid #111', outlineOffset: '6px'}, {outline: '2px solid transparent', outlineOffset: '6px'}], {duration: 2400, iterations: 2}); } }, 400);
+  if (hs.startsWith('sp-') || hs.startsWith('hang-') || hs.startsWith('loai-') || gm) setTimeout(() => { const el = focusMa ? document.querySelector(`#grid .card[data-ma="${focusMa}"]`) : $('#san-pham'); if (el) { el.scrollIntoView({behavior: 'smooth', block: 'center'}); if (focusMa) el.animate([{outline: '2px solid #111', outlineOffset: '6px'}, {outline: '2px solid transparent', outlineOffset: '6px'}], {duration: 2400, iterations: 2}); } }, 400);
   $('#maxOff').textContent = Math.max(0, ...DATA.map(off)) + '%'; $('#promoOff').textContent = Math.max(0, ...DATA.map(off));
   const withImg = DATA.filter(p => p.anh && !soldOut(p)).sort((a, b) => off(b) - off(a));
   const pickL = l => withImg.find(p => p.loai === l);
