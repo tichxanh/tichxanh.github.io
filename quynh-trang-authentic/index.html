@@ -689,7 +689,7 @@ $('#mode').addEventListener('click', e => { const b = e.target.closest('button')
 /* gửi đơn */
 const MOBILE = /android|iphone|ipad|ipod|zalo|fban|fbav/i.test(navigator.userAgent);
 function compose(kind) {
-  const lines = [...order.values()].map(o => `• ${o.q} × ${label(o)} – ${fmt(lineTotal(o))}`);
+  const lines = [...order.values()].map(o => { const lk = (byMa(o.ma) || {}).link; return `• ${o.q} × ${label(o)} – ${fmt(lineTotal(o))}` + (lk ? `\n   ${lk}` : ''); });   /* kèm link sản phẩm trên web hãng để shop tìm đúng mẫu */
   const wh = $('#wh').value.trim(), nt = $('#nt').value.trim(), ph = $('#ph').value.trim();
   if (kind === 'ask') return [`Chào ${SHOP.ten}, mình muốn nhờ shop tư vấn các sản phẩm sau:`, ...lines, `Tạm tính: ${fmt(sub())} (chưa gồm cước +kg)`, nt ? `Mình cần tư vấn: ${nt}` : 'Nhờ shop tư vấn size, giá và thời gian hàng về giúp mình.', ph ? `SĐT: ${ph}` : ''].filter(Boolean).join('\n');
   return [`Chào ${SHOP.ten}, mình đặt hàng ${SALE.ten}:`, ...lines, `Tạm tính: ${fmt(sub())}`, `Cọc ${SALE.coc}%: ${fmt(cocAmt())}`, `${mode}${wh ? ': ' + wh : ''}`, `SĐT: ${ph}`, nt ? `Ghi chú: ${nt}` : '', `Giá chưa gồm cước +kg (hàng về báo kg thực tế)`].filter(Boolean).join('\n');
