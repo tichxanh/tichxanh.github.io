@@ -572,6 +572,16 @@ const sizesOf = p => list(p.size), hetOf = p => list(p.het_size), mauOf = p => l
 const szOut = (p, z, m) => hetOf(p).includes(z) || (m && hetOf(p).includes(z + '@' + m));   /* het_size: "XL" = hết mọi màu, "XL@Đen" = chỉ hết màu Đen */
 const soldOut = p => p.trang_thai === 'het' || (sizesOf(p).length && sizesOf(p).every(s => hetOf(p).includes(s)));
 const closed = () => Date.now() > new Date(SALE.han).getTime();
+/* cùng một mẫu (cùng mã sản phẩm + màu) sale ở nhiều nước: chỉ giữ nước có giá bán (đ) thấp nhất, ưu tiên nơi còn hàng.
+   COS: mã 10 số cuối link (7 số mẫu + 3 số màu, giống nhau ở mọi nước). Hãng khác: giữ nguyên từng dòng */
+const maMau = p => { const m = /cos\.com/.test(p.link || '') && String(p.link).match(/(\d{10})(?!.*\d{10})/); return m ? (p.hang || '') + '|' + m[1] : 'ma|' + p.ma; };
+function bestOf(ps) {
+  const best = new Map();
+  for (const p of ps) { const k = maMau(p), q = best.get(k);
+    if (!q || (soldOut(q) && !soldOut(p)) || (soldOut(q) === soldOut(p) && price(p) < price(q))) best.set(k, p); }
+  const keep = new Set(best.values());
+  return ps.filter(p => keep.has(p));
+}
 
 /* chọn size, màu trên thẻ */
 const sel = {};
@@ -721,6 +731,7 @@ $('#eb').textContent = SALE.ten + ' · order theo đợt';
 
 (async () => {
   await Promise.all([loadData(), loadRates()]);
+  DATA = bestOf(DATA);
   /* link từ fanpage: #sp-MA (một sản phẩm), #hang-COS / #hang-Massimo-Dutti, #loai-Ao-khoac, #nu / #nam, #nam-Ao-so-mi (đồ nam, áo sơ mi) */
   const plain = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').replace(/\s+/g, '-');
   const hs = decodeURIComponent(location.hash.slice(1));
