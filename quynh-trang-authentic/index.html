@@ -297,7 +297,7 @@ select#sort{appearance:none;-webkit-appearance:none;background:transparent url("
 
 </head>
 <body>
-<div class="ann" aria-hidden="true"><div class="track"><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Nhật · COS Úc · COS Ba Lan · Massimo Dutti Ba Lan</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Nhật · COS Úc · COS Ba Lan · Massimo Dutti Ba Lan</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span></div></div>
+<div class="ann" aria-hidden="true"><div class="track"><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Nhật · COS Úc · COS Mỹ · COS Ba Lan · COS Tây Ban Nha · Massimo Dutti Ba Lan</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span><span><b>Hàng authentic</b> · order từ web chính hãng</span><span>COS Nhật · COS Úc · COS Mỹ · COS Ba Lan · COS Tây Ban Nha · Massimo Dutti Ba Lan</span><span>Cọc 50% · hàng về báo kg thực tế</span><span>Tư vấn size miễn phí qua Zalo 0915 506 709</span></div></div>
 
 <header class="hd" id="top">
   <div class="wrap">
@@ -597,11 +597,12 @@ const okG = p => gt === 'all' || !p.gioi_tinh || p.gioi_tinh === gt;
 const inScope = p => (brand === 'all' || p.hang === brand) && okG(p);
 const dmRank = c => { const i = DM_ORDER.indexOf(c); return i < 0 ? 99 : i; };
 const cats = () => ['all', ...[...new Set(DATA.filter(inScope).map(dm).filter(Boolean))].sort((a, b) => dmRank(a) - dmRank(b) || a.localeCompare(b, 'vi'))];
+const nuoc = p => ((p.nguon || '').match(/\(([^)]+)\)/) || [])[1] || '';   /* nước bán, lấy trong ngoặc của cột nguon */
 function card(p) {
   const s = sizesOf(p), m = mauOf(p), het = soldOut(p), d = off(p), pk = picks(p.ma), em = pk.mau || m[0] || '';
   return `<article class="card${het ? ' soldout' : ''}" data-ma="${esc(p.ma)}">
     <div class="ph">${pic(p)}${d ? `<span class="badge">-${d}%</span>` : ''}<span class="src" data-brand="${esc(p.hang || '')}" style="cursor:pointer">${esc(p.hang || '')}</span></div>
-    <div class="cb"><span class="brand">${esc(p.hang || p.nguon || '')}</span><h3>${esc(p.ten)}</h3>
+    <div class="cb"><span class="brand">${esc(p.hang || p.nguon || '')}${nuoc(p) ? ' · ' + esc(nuoc(p)) : ''}</span><h3>${esc(p.ten)}</h3>
     <div class="price"><b>${fmt(price(p))}</b><span class="kg">+kg</span>${oldPrice(p) ? `<s>${fmt(oldPrice(p))}</s>` : ''}</div>
     <span class="orig">Giá gốc ${gocTxt(p)}${p.link ? ` · <a class="lk" href="${esc(p.link)}" target="_blank" rel="noopener">Xem trên web hãng ↗</a>` : ''}</span>
     ${s.length ? `<div><span class="lbl">Size</span><div class="opts" data-k="size">${s.map(z => `<button class="sz" type="button" data-v="${esc(z)}" ${szOut(p, z, em) || het ? 'disabled' : ''} aria-pressed="${pk.size === z}" aria-label="Size ${esc(z)}${szOut(p, z, em) ? ' đã hết' : ''}">${esc(z)}</button>`).join('')}</div></div>` : ''}
@@ -610,7 +611,7 @@ function card(p) {
 }
 function render() {
   const dmSet = new Set(DATA.map(dm)), okC = p => cat === 'all' || dm(p) === cat || (!dmSet.has(cat) && p.loai === cat);  /* link cũ #loai-Dam-vay vẫn lọc theo loai */
-  let ps = DATA.filter(p => inScope(p) && okC(p) && (!kw || (p.ten + ' ' + p.hang + ' ' + p.loai + ' ' + dm(p) + ' ' + (GT[p.gioi_tinh] || '')).toLowerCase().includes(kw)));
+  let ps = DATA.filter(p => inScope(p) && okC(p) && (!kw || (p.ten + ' ' + p.hang + ' ' + (p.nguon || '') + ' ' + p.loai + ' ' + dm(p) + ' ' + (GT[p.gioi_tinh] || '')).toLowerCase().includes(kw)));
   if (sortBy === 'asc') ps.sort((a, b) => price(a) - price(b));
   if (sortBy === 'desc') ps.sort((a, b) => price(b) - price(a));
   if (sortBy === 'off') ps.sort((a, b) => off(b) - off(a));
