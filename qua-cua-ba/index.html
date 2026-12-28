@@ -334,6 +334,25 @@ html.app,.app body{height:100%;overflow:hidden;overscroll-behavior:none;touch-ac
 .app #orderDlg.s2 .fld>span{margin:0;line-height:1.2}
 .app #orderDlg.s2 .seg button{padding-top:5px;padding-bottom:5px}
 .app #orderDlg.s2 .sh-b{gap:2px;padding-top:4px;padding-bottom:4px}.app #orderDlg.s2 .fld{margin-bottom:2px}
+/* phóng cho đầy màn hình */
+@media (min-height:700px) and (max-width:759px){
+.app #home{gap:12px}#home .brand{font-size:21px}#home h1{font-size:clamp(32px,10vw,46px)}
+.tile{padding:18px 16px;font-size:19px}.tile small{font-size:14px}
+.app .panel h2{font-size:30px}.app .panel p,.app .panel h3+p{font-size:19px;line-height:1.55}.app .make .flow h3{font-size:25px}
+.app .board li:not(.grp){padding-top:16px;padding-bottom:16px}.app .board li .nm{font-size:20px}.app .board .free{font-size:13px}.app .board .pz{font-size:23px}
+.app #dat-don .line{padding:15px 10px}.app #dat-don .line .m{font-size:17px}.app #dat-don .line .pz{font-size:19px}
+.app .fq{font-size:17px;padding:13px 16px;margin-bottom:8px}.app #hoi-dap h2{font-size:26px!important}
+.dk button{font-size:17px;padding:15px 26px}.back{font-size:16px;padding:10px 18px}
+}
+@media (min-width:760px) and (min-height:560px){
+.app #home{max-width:1100px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr;column-gap:32px;row-gap:16px;padding:32px}
+#home .brand{grid-column:1;font-size:24px}#home h1{grid-column:1;font-size:clamp(40px,4.6vw,56px)}
+#home .pic{grid-column:2;grid-row:1/4}#home .tiles{grid-column:1;align-self:end;gap:12px}
+.tile{padding:20px;font-size:20px}.tile small{font-size:14px}
+.app .panel{max-width:none}.app .panel>.wrap{max-width:640px;margin:0 auto;zoom:1.2}
+.app .make .flow p,.app .panel>.wrap p{font-size:17px}
+}
+#home .tile:last-child:nth-child(even){grid-column:1/-1}
 </style>
 </head>
 <body>
