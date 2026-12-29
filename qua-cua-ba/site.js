@@ -26,8 +26,9 @@ function cuon(){
   pMe=tienDo(me); $('.vach').style.setProperty('--p',pMe);
   const b=Math.round(pMe*(buoc.length-1)); buoc.forEach((x,i)=>x.classList.toggle('on',i===b));
   const t=tienDo(gio)*lop.length; let dang=0;
-  lop.forEach((x,i)=>{const k=i?kep((t-i+.3)/.6):1; x.style.setProperty('--k',muot(k)); if(k>.5)dang=i});
-  $('.bao').style.setProperty('--x',muot(kep((t-3)/.55)));
+  lop.forEach((x,i)=>{if(t>=i)dang=i}); if(dang>=lop.length)dang=lop.length-1;
+  lop.forEach((x,i)=>x.style.setProperty('--k',i<=dang?1:0));
+  $('.bao').style.setProperty('--x',dang>=3?1:0);
   mon.forEach((x,i)=>x.classList.toggle('on',i===dang));
   muc.forEach((x,i)=>x.setAttribute('aria-current',i===dang));
 }
