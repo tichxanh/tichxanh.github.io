@@ -10,15 +10,16 @@ const dong=!matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(dong) goc.classList.add('mo');
 
 /* ---------- chuyển động theo cuộn ---------- */
-const dau=$('.dau'), me=$('.me'), gio=$('.gio'), chuyen=$('.ke');
+const me=$('.me'), gio=$('.gio'), chuyen=$('.ke');
 const lop=$$('.gio .lop'), mon=$$('.mon li'), buoc=$$('.buoc li'), muc=$$('.muc button');
 if(dong) $$('p',chuyen).forEach(p=>{p.innerHTML=p.textContent.trim().split(/\s+/).map(w=>`<i>${w}</i>`).join(' ')});
 const chuKe=$$('i',chuyen);
 const tienDo=el=>{const r=el.getBoundingClientRect();return kep(-r.top/(r.height-innerHeight))};
+const mucDau=$$('.dau nav a').map(a=>[a,$(a.getAttribute('href'))]);
 let pMe=0, cho=false;
 function cuon(){
   cho=false;
-  dau.classList.toggle('dac',scrollY>innerHeight*.75);
+  let o=null; mucDau.forEach(([a,e])=>{if(e.getBoundingClientRect().top<innerHeight*.4)o=a}); mucDau.forEach(([a])=>a===o?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
   if(!dong) return;
   const h=innerHeight, rk=chuyen.getBoundingClientRect();
   if(rk.top<h&&rk.bottom>-h){const p=kep((h*.82-rk.top)/(rk.height+h*.25))*(chuKe.length+8);chuKe.forEach((w,i)=>w.style.setProperty('--s',kep((p-i)/8)))}
@@ -57,7 +58,7 @@ function ve(p,ms){
   const t=p*4, i=Math.min(3,Math.floor(t)), f=kep((t-i-.22)/.56), gan=k=>kep(1-Math.abs(i+muot(f)-k)*1.25);
   /* vỏ dừa tách đôi */
   const vo=i===0?muot(f):1;
-  if(vo<1)[-1,1].forEach(s=>{c.save();c.translate(s*vo*.55,vo*.12);c.rotate(s*vo*.5);c.globalAlpha=1-vo;c.lineWidth=.13;c.strokeStyle='#6b4526';c.beginPath();c.arc(0,0,.815,s>0?-T/4:T/4,s>0?T/4:T*.75);c.stroke();c.lineWidth=.03;c.strokeStyle='#3f2614';c.beginPath();c.arc(0,0,.885,s>0?-T/4:T/4,s>0?T/4:T*.75);c.stroke();c.restore()});
+  if(vo<1)[-1,1].forEach(s=>{c.save();c.translate(s*vo*.55,vo*.12);c.rotate(s*vo*.5);c.globalAlpha=1-vo;c.lineWidth=.13;c.strokeStyle='#4a2b18';c.beginPath();c.arc(0,0,.815,s>0?-T/4:T/4,s>0?T/4:T*.75);c.stroke();c.lineWidth=.03;c.strokeStyle='#2e190d';c.beginPath();c.arc(0,0,.885,s>0?-T/4:T/4,s>0?T/4:T*.75);c.stroke();c.restore()});
   if(i===0){c.globalAlpha=1-vo;dia(.46,'#d9dccb');dia(.4,'#e9ebdf');c.globalAlpha=1}
   /* chảo */
   const ch=gan(3); if(ch>0){c.save();c.globalAlpha=ch;c.scale(.9+.1*ch,.9+.1*ch);c.fillStyle='#1d1715';c.beginPath();c.roundRect(-.07,.78,.14,.5,.05);c.fill();dia(.86,'#1d1715');dia(.8,'#39302c');dia(.7,'#453a35');c.restore()}
